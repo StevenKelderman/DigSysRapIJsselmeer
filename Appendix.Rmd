@@ -18,6 +18,268 @@
 
 # Overzicht gebruikte data {#data}
 
+# Aannvullende figuren (#extrafiguren)
+## Water {#water}
+Deze paragraaf beschrijft de verschillende componenten van de waterbalans van het IJsselmeer. Eerst worden de verschillende posten van wateraanvoer en -afvoer afzondelijk gepresenteerd. Vervolgens worden deze componenten samengebracht in één waterbalans op dagbasis voor de jaren 2018 t/m 2022. 
+
+
+```{r 01-Debiet-IJssel, echo=FALSE, fig.cap="Gemiddelde IJsselafvoer per dag bij Olst."}
+knitr::include_graphics("images/debiet/WADAR_debiet_olst_20260824.png")
+```
+
+```{r 02-Debiet-Lorentzsluizen, echo=FALSE, fig.cap="Gemiddeld spuidebiet per dag Lorentz spuisluizen."}
+knitr::include_graphics("images/debiet/carlijn_debiet_YMR_Lorentz_spuisluizen_Afsluitdijk_20261125.png")
+```
+
+```{r 03-Debiet-Stevinssluizen, echo=FALSE, fig.cap="Gemiddeld spuidebiet per dag Stevin spuisluizen."}
+knitr::include_graphics("images/debiet/carlijn_debiet_YMR_Stevin_spuisluizen_Afsluitdijk_20261125.png")
+```
+
+```{r 04-Debiet-Houtribsluis, echo=FALSE, fig.cap="Gemiddeld spuidebiet per dag Houtribsluis noord."}
+knitr::include_graphics("images/debiet/WADAR_debiet_lelystad_houtribsluis_noord_20260824.png")
+```
+
+```{r 05-Debiet-Krabbersgatsluizen, echo=FALSE, fig.cap="Gemiddeld spuidebiet per dag Krabbersgat."}
+knitr::include_graphics("images/debiet/WADAR_debiet_krabbersgat_ijsselmeer_20260824.png")
+```
+
+```{r 06-Debiet-overig, echo=FALSE, fig.cap="Overige regionale watervraag."}
+knitr::include_graphics("images/debiet/carlijn_debiet_overig_YMR_20261125.png")
+```
+
+```{r 01-Berging-IJsselmeer, echo=FALSE, fig.cap="Berging IJsselmeer."}
+knitr::include_graphics("images/debiet/carlijn_debiet_YMR_Berging_IJsselmeer_20261125.png")
+```
+
+```{r 01-Neerslag, echo=FALSE, fig.cap="Neerslag op dagbasis IJsselmeer."}
+knitr::include_graphics("images/debiet/carlijn_debiet_YMR_Neerslag_20261125.png")
+```
+
+```{r 02-Verdamping, echo=FALSE, fig.cap="Verdamping op dagbasis IJsselmeer."}
+knitr::include_graphics("images/debiet/carlijn_debiet_YMR_Verdamping_20261125.png")
+```
+
+```{r 01-waterbalans-abs, echo=FALSE, fig.cap="Waterbalans op dagbasis IJsselmeer."}
+knitr::include_graphics("images/waterbalans/daily_in_out_netto_flow_YMR_20261125.png")
+```
+
+```{r 02-waterbalans-rel, echo=FALSE, fig.cap="Maandelijkse waterbalans relatief."}
+knitr::include_graphics("images/waterbalans/monthly_in_out_percentage_YMR_20261125.png")
+```
+
+## Wind {#wind}
+
+De onderstaande interactieve figuur toont de windsnelheid en windrichting op meetlocatie Stavoren. Wind is een belangrijke sturende factor binnen het watersysteem en heeft invloed op onder andere waterstanden, menging van de waterkolom en de verspreiding van stoffen. De tijdreeksen laten zowel seizoensgebonden patronen als kortdurende stormachtige gebeurtenissen zien. Linksboven in de figuur kan het jaar via een drop-down menu aangepast worden. 
+
+```{r interactive-wind, echo=FALSE, results='asis'}
+cat(
+  '<iframe
+      src="images/wind/wind_speed_direction_Stavoren_IJsselmeer.html"
+      width="100%"
+      height="650px"
+      style="border:none;">
+   </iframe>'
+)
+```
+
+
+```{r wind, echo=FALSE}
+# imgs <- list.files(
+#   "images/wind",
+#   pattern = "\\.png$",
+#   full.names = TRUE
+# )
+# 
+# knitr::include_graphics(imgs)
+```
+
+## Zout {#zout}
+
+```{r jaargemiddeldeSal, fig.height=20, fig.width=10, fig.cap="Jaargemiddelde saliniteit in de Waddenzee. Maandgemiddelden (punten) en individuele metingen (kleinste punten) geven het bereik aan. Jaargemiddelde is alleen berekend bij meer dan 10 metingen per jaar. "}
+# 
+# 
+# plotlocaties = c("Vliestroom", "Marsdiep noord", "Doove Balg west", "Dantziggat", "Boomkensdiep", "Terschelling 10 km uit de kust","Rottumerplaat 3 km uit de kust", "Huibertgat oost", "Bocht van Watum", "Groote Gat noord")
+# 
+# par = "NVT"
+# gro = "SALNTT"
+# parlabel = "saliniteit in PSU"
+# xlabel = "jaar"
+# 
+# parData <- WQ %>% 
+#   filter(parameter.code == par, grootheid.code == gro, as.numeric(kwaliteitswaarde.code) < 50) %>%
+#   filter(locatie.naam %in% plotlocaties) %>%
+#   arrange(geometriepunt.x) %>%
+#   mutate(jaar = year(tijdstip), maand = month(tijdstip)) %>%
+#   mutate(locatie.naam = factor(locatie.naam, levels = plotlocaties))
+# 
+#   ggplot() +
+#     geom_point(data = parData, aes(as.Date(tijdstip), numeriekewaarde, color = "individuele metingen"), alpha = 1, size = 0.65) +
+#     geom_point(data = parData %>%
+#                  group_by(locatie.naam, jaar, maand) %>% summarize(maandgemiddelde = mean(numeriekewaarde), n = n()),
+#                aes(as.Date(lubridate::ymd(paste(jaar, maand, "15"))), maandgemiddelde, color = "maandgemiddelde"), size = 1
+#     ) +
+#     geom_line(data = parData %>%
+#                 group_by(locatie.naam, jaar, maand) %>% summarize(maandgemiddelde = mean(numeriekewaarde), n = n()) %>% ungroup() %>%
+#                 group_by(locatie.naam, jaar) %>% summarize(jaargemiddelde = mean(maandgemiddelde), `n/jaar` = sum(n)) %>% ungroup() %>%
+#                 filter(`n/jaar` > 10),
+#               aes(as.Date(lubridate::ymd(paste(jaar, "07", "01"))), jaargemiddelde, color = "jaargemiddelde"), size = 1.5, alpha = 0.8
+#     ) +
+#     coord_cartesian(ylim = c(5,NA)) +
+#     ylab(parlabel) + xlab(xlabel) +
+#     facet_wrap(~ locatie.naam, ncol = 1) +  #scales = "free",
+#     theme_wq +
+#     theme(legend.position = "bottom") +
+#     scale_colour_manual(name = "",
+#                         values = c("maandgemiddelde" = "black", 
+#                                    "jaargemiddelde" = "red",
+#                                    "metingen" = "darkgrey")) +
+#     guides(colour = guide_legend(override.aes = list(shape = 1, size = 3)))
+# 
+```
+
+```{r plotSaliniteitAnomalie, fig.margin=TRUE, fig.height = 20, fig.width = 10, fig.cap="Anomalie (afwijking van het langjarig gemiddelde) van saliniteit voor de gehele meetperiode"}
+# 
+# plotlocaties = c("Vliestroom", "Marsdiep noord", "Doove Balg west", "Dantziggat", "Boomkensdiep", "Terschelling 10 km uit de kust","Rottumerplaat 3 km uit de kust", "Huibertgat oost", "Bocht van Watum", "Groote Gat noord")
+# 
+# par = "NVT"
+# grp = "SALNTT"
+# parlabel = "anomalie salinteit"
+# jet.colors <- colorRampPalette(c("#00007F", "blue", "#007FFF", "cyan", "#7FFF7F", "yellow", "#FF7F00", "red", "#7F0000"))
+# my_breaks = c(5, 10, 15, 20, 25, 30)
+# k = 13
+# 
+# WQ %>%
+#   dplyr::select(tijdstip, locatie.naam, grootheid.code, parameter.code, eenheid.code, geometriepunt.x, geometriepunt.y, coordinatenstelsel, bemonsteringshoogte, referentievlak, kwaliteitswaarde.code, numeriekewaarde) %>%
+#   dplyr::filter(parameter.code == par, grootheid.code == gro, as.numeric(kwaliteitswaarde.code) < 50, year(tijdstip) >= 1989) %>%
+#   dplyr::filter(locatie.naam %in% plotlocaties) %>%
+#   dplyr::mutate(jaar = year(tijdstip), maand = month(tijdstip)) %>%
+#   # mutate(logwaarde = log(numeriekewaarde)+0.001) %>%
+#   dplyr::group_by(locatie.naam, jaar, maand) %>% dplyr::summarize(maandgemiddelde = mean(numeriekewaarde)) %>% ungroup() %>%
+#   dplyr::group_by(locatie.naam) %>% dplyr::mutate(anomalie = maandgemiddelde - mean(maandgemiddelde)) %>% ungroup() %>% 
+#   tidyr::complete(locatie.naam, jaar, maand, fill = list(maandgemiddelde = NA, anomalie = NA)) %>% 
+#   mutate(datum = as.Date(lubridate::ymd(paste(jaar, maand, "15")))) %>%
+#   arrange(locatie.naam, datum) %>%
+#   # mutate(anomalie = oce::fillGap(anomalie)) %>%
+#   group_by(locatie.naam) %>% mutate(rM=rollmean(anomalie,k, na.pad=TRUE, align="center", na.rm = T)) %>%
+#   mutate(locatie.naam = factor(locatie.naam, levels = plotlocaties)) %>% 
+#   ggplot(aes(datum, anomalie)) + 
+#   geom_point(aes(color = maandgemiddelde), alpha = 0.4) +   #size = `n/jaar`
+#   geom_line(aes(y=rM), size = 1, color = "blue")  +
+#   coord_cartesian(ylim = c(-5,5)) +
+#   ylab(parlabel) +
+#   facet_wrap(~ locatie.naam, ncol = 1) +  #scales = "free",
+#   scale_color_gradientn(colours = jet.colors(7), name = "maandgemiddelde saliniteit in mg/l",
+#                         trans = "log", breaks = my_breaks, labels = my_breaks) +
+#   # scale_color_viridis_c(values = rescale(0:300)) +
+#   # guides(colour = guide_legend("maandgemiddeld ZS")) +
+#   theme_wq +
+#   theme(legend.position = "bottom", legend.key.width = unit(2.5, "cm"))
+# 
+```
+
+De onderstaande figuren tonen de gemeten chlorideconcentraties op verschillende dieptes voor de volgende meetpunten: Andijk, PWN, Den Oever (IJsselmeer binnenhaven; spuisluis binnen; Waddenzee voorhaven kolk; IJsselmeer Vaargeul; Stevinsluizen zuid), Kornwerderzand (IJsselmeer binnenhaven; Waddenzee voorhaven kolk; IJsselmeer Middelgronden; IJsselmeer spui; IJsselmeer vaargeul; Spuihaven zuid), Vrouwezand, Gemaal Lely, Gemaal Blocq van Kuffeler (hoog; laag), Gemaal Zeeburg, Schellingwouderbrug en Spui Schellingwoude. Wanneer er geen data te zien zijn, betekent dit dat deze gegevens niet beschikbaar zijn.
+
+
+```{r zoutbalans, echo=FALSE}
+#  imgs <- list.files(
+#    "images/saliniteit",
+#    pattern = "\\.png$",
+#    full.names = TRUE
+# )
+# 
+# knitr::include_graphics(imgs)
+```
+
+### IJsselmeer
+
+```{r 01-Zout-Andijk, echo=FALSE, fig.cap="Chloride Andijk"}
+knitr::include_graphics("images/saliniteit/WADAR_chloride_Andijk_20260824.png")
+```
+
+```{r 01-Zout-PWN, echo=FALSE, fig.cap="Chloride PWN"}
+knitr::include_graphics("images/saliniteit/carlijn_chloride_PWN_WRK_III_20260824.png")
+```
+
+```{r 02-Zout-Den-oever-IJsselmeer-binnenhaven, echo=FALSE, fig.cap="Chloride Den Oever binnenhaven"}
+knitr::include_graphics("images/saliniteit/WADAR_chloride_Den_Oever_IJsselmeer_binnenhaven_20260824.png")
+```
+
+```{r 03-Zout-Den-oever-spuisluis-binnen, echo=FALSE, fig.cap="Chloride Den Oever spuisluis binnen"}
+knitr::include_graphics("images/saliniteit/WADAR_chloride_Den_Oever_spuisluis_binnen_20260824.png")
+```
+
+```{r 04-Zout-Den-oever-waddenzee, echo=FALSE, fig.cap="Chloride Den Oever voorhaven kolk"}
+knitr::include_graphics("images/saliniteit/WADAR_chloride_Den_Oever_Waddenzee_voorhaven_kolk_20260824.png")
+```
+
+```{r 05-Zout-Den-oever-vaargeul, echo=FALSE, fig.cap="Chloride Den Oever Vaargeul"}
+knitr::include_graphics("images/saliniteit/WADAR_chloride_Den_Oever_IJsselmeer_Vaargeul_20260824.png")
+```
+
+```{r 06-Zout-Den-oever-stevinsluizen-zuid, echo=FALSE, fig.cap="Chloride Den Oever Stevinsluizen zuid"}
+knitr::include_graphics("images/saliniteit/WADAR_chloride_Den_Oever_Stevinsluizen_zuid_20260824.png")
+```
+
+```{r 07-Zout-Kornwerderzand-IJsselmeer-binnenhaven, echo=FALSE, fig.cap="Chloride Kornwerderzand binnenhaven"}
+knitr::include_graphics("images/saliniteit/WADAR_chloride_Kornwerderzand_IJsselmeer_binnenhaven_20260824.png")
+```
+
+```{r 08-Zout-Kornwerderzand-Waddenzee, echo=FALSE, fig.cap="Chloride Kornwerderzand Waddenzee"}
+knitr::include_graphics("images/saliniteit/WADAR_chloride_Kornwerderzand_Waddenzee_voorhaven_kolk_20260824.png")
+```
+
+```{r 09-Zout-Kornwerderzand-middelgronden, echo=FALSE, fig.cap="Chloride Kornwerderzand Middelgronden"}
+knitr::include_graphics("images/saliniteit/WADAR_chloride_Kornwerderzand_IJsselmeer_Middelgronden_20260824.png")
+```
+
+```{r 10-Zout-Kornwerderzand-spui, echo=FALSE, fig.cap="Chloride Kornwerderzand spui"}
+knitr::include_graphics("images/saliniteit/WADAR_chloride_Kornwerderzand_IJsselmeer_spui_20260824.png")
+```
+
+```{r 11-Zout-Kornwerderzand-vaargeul, echo=FALSE, fig.cap="Chloride Kornwerderzand Vaargeul"}
+knitr::include_graphics("images/saliniteit/WADAR_chloride_Kornwerderzand_IJsselmeer_vaargeul_20260824.png")
+```
+
+```{r 12-Zout-Kornwerderzand-spuihaven-zuid, echo=FALSE, fig.cap="Chloride Kornwerderzand spuihaven zuid"}
+knitr::include_graphics("images/saliniteit/WADAR_chloride_Kornwerderzand_Spuihaven_zuid_20260824.png")
+```
+
+```{r 13-Zout-Vrouwezand, echo=FALSE, fig.cap="Chloride Vrouwezand"}
+knitr::include_graphics("images/saliniteit/WADAR_chloride_Vrouwezand_meetpaal_20260824.png")
+```
+
+```{r 14-Zout-gemaal-Lely, echo=FALSE, fig.cap="Chloride gemaal Lely"}
+knitr::include_graphics("images/saliniteit/carlijn_chloride_gemaal_Lely_Hollands_Kroon_HHNK_20260824.png")
+```
+
+### Markermeer
+
+```{r 01-Zout-Blocq-van-Kuffeler-hoog, echo=FALSE, fig.cap="Chloride Blocq-van-Kuffeler-hoog"}
+knitr::include_graphics("images/saliniteit/carlijn_chloride_gemaal_Blocq_van_Kuffeler_hoog_20260824.png")
+```
+
+```{r 02-Zout-Blocq-van-Kuffeler-laag, echo=FALSE, fig.cap="Chloride Blocq-van-Kuffeler-laag"}
+knitr::include_graphics("images/saliniteit/carlijn_chloride_gemaal_Blocq_van_Kuffeler_laag_20260824.png")
+```
+
+```{r 03-Zout-gemaal-zeeburg-aanvoer, echo=FALSE, fig.cap="Chloride gemaal-zeeburg-aanvoer"}
+knitr::include_graphics("images/saliniteit/carlijn_chloride_gemaal_Zeeburg_aanvoer_Amsterdam_20260824.png")
+```
+
+```{r 04-Zout-gemaal-zeeburg-afvoer, echo=FALSE, fig.cap="Chloride gemaal-zeeburg-afvoer"}
+knitr::include_graphics("images/saliniteit/carlijn_chloride_gemaal_Zeeburg_afvoer_Amsterdam_20260824.png")
+```
+
+```{r 05-Zout-Oranjesluizen, echo=FALSE, fig.cap="Chloride Schellingwoudebrug"}
+knitr::include_graphics("images/saliniteit/WADAR_chloride_Amsterdam_Schellingwouderbrug_20260824.png")
+```
+
+```{r 06-Zout-Schellingwoude, echo=FALSE, fig.cap="Chloride Oranjesluizen/Schellingerwoude"}
+knitr::include_graphics("images/saliniteit/carlijn_chloride_spui_Schellingwoude_20260824.png")
+```
+
+
+
 
 <!-- ## Zeespiegelstijging {#Appzeespiegelstijging} -->
 <!-- In de DSR Waddenzee is de jaargemiddelde waterstand voor de zes hoofdstations langs de Nederlandse kust overgenomen uit de Zeespiegelmonitor. In deze studie is de stijging van de zeespiegel nauwkeurig onderzocht en berekend. De berekening en aanvullende en interactieve figuren kunnen worden ingezien via de [Jupyter Notebook Zeespiegelmonitorberekening](https://nbviewer.jupyter.org/github/openearth/sealevel/blob/master/notebooks/dutch-sea-level-monitor.ipynb). -->
