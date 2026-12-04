@@ -17,7 +17,7 @@ always_allow_html: true
 
 #  {.unnumbered}
 
-<!-- <!-- # Voorwoord {- #voorwoord} --> -->
+<!-- # Voorwoord {- #voorwoord} -->
 
 <!-- !!! DIT IS EEN TESTVERSIE !!! -->
 

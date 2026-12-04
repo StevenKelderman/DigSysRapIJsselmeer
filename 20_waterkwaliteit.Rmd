@@ -10,44 +10,15 @@ theme_wq = theme_bw()
 ```
 
 ```{r readWQData}
-# ddl\standard\WQ_TS_trendstations_allyears.csv
-path <- "https://watersysteemdata.deltares.nl/thredds/fileServer/watersysteemdata/Wadden/ddl/standard/WQ_TS_trendstations_allyears.csv"
-# path <- file.path( datadir, "ddl", "standard/", "WQ_TS_trendstations_allyears.csv")
-WQ <- read_delim(path, delim = ";", guess_max = 1000000, na = c("999999999999", "999999e32"))
-ZS <- read_delim(file.path(datadir, "RWS", "standard", "ZS_all.csv"), delim = ";") %>%
-  mutate(kwaliteitswaarde.code = as.character(kwaliteitswaarde.code))
-
-WQ <- WQ %>% bind_rows(ZS)
-
-# ddl\standard\WQ_TS_trendstations_allyears.csv
-path_IJS <- "https://watersysteemdata.deltares.nl/thredds/fileServer/watersysteemdata/IJsselmeer/locaties_debiet.csv"
-# path <- file.path( datadir, "ddl", "standard/", "WQ_TS_trendstations_allyears.csv")
+path_IJS <- "https://watersysteemdata.deltares.nl/thredds/fileServer/watersysteemdata/IJsselmeer/locaties_debiet_YMR_MMR.csv"
 WQ_IJS <- read_delim(path_IJS, delim = ";", guess_max = 1000000, na = c("999999999999", "999999e32"))
 
 ```
 
 ## Interactieve figuur
-Figuur \@ref(fig:kaartDDLlocaties) toont welke metingen gebruikt zijn voor het IJsselmeer. 
+Figuur \@ref(fig:kaartDDLlocaties) toont welke metingen gebruikt zijn voor het IJsselmeer en Markermeer. 
 
 ```{r kaartDDLlocaties, cache=F, fig.cap = "Gebruikte meetlocaties."}
-
-plotlocaties = c("Vliestroom", "Marsdiep noord", "Doove Balg west", "Dantziggat", "Boomkensdiep", "Terschelling 10 km uit de kust","Rottumerplaat 3 km uit de kust", "Huibertgat oost", "Bocht van Watum", "Groote Gat noord")
-
-WQlocations <- WQ %>%
-  distinct(locatie.code, locatie.naam, geometriepunt.x, geometriepunt.y, grootheid.code, parameter.code) %>% st_as_sf(coords = c("geometriepunt.x", "geometriepunt.y"), crs = 4326) %>%
-  filter(locatie.naam %in% plotlocaties)
-# 
-# leaflet::leaflet(WQlocations) %>%
-#   leaflet::addTiles(group = "OSM") %>%
-#   # addProviderTiles(providers$Esri.WorldTopoMap, group = "Esri.WorldTopoMap") %>%
-#   # addProviderTiles(providers$Esri.WorldImagery, group = "Esri.WorldImagery") %>%
-#   # leaflet::addProviderTiles("OpenSeaMap", group = "OpenSeaMap") %>%
-#   leaflet::addCircleMarkers(label = ~htmltools::htmlEscape(paste0(locatie.naam)), group = "all_locations", radius = 4, labelOptions = labelOptions(noHide = T, direction = 30)) #%>%
-#   # leaflet::addLayersControl(
-#   #   baseGroups = c("OSM",  "Esri.WorldTopoMap", "Esri.WorldImagery"),
-#   #   overlayGroups = c("all_locations", "watersysteem", "OpenSeaMap")) %>%    #, "KRW waterlichamen 2006"
-#   # hideGroup("KRW waterlichamen 2006")
-
 
 WQlocations_IJS <- WQ_IJS %>%
   distinct(naam, X, Y,) %>% st_as_sf(coords = c("X", "Y"), crs = 4326)
@@ -78,10 +49,21 @@ leaflet::leaflet(WQlocations_IJS) %>%
 
 ```
 
-```{r def, echo=FALSE, results='asis'}
+```{r YMR, echo=FALSE, results='asis'}
 cat(
   '<iframe
-      src="images/interactive/interactive_plot_YMR_waterbalans_wind_saliniteit_20261125.html"
+      src="images/interactive/interactive_plot_YMR_waterbalans_wind_saliniteit_20261204.html"
+      width="100%"
+      height="1200px"
+      style="border:none;">
+   </iframe>'
+)
+```
+
+```{r MMR, echo=FALSE, results='asis'}
+cat(
+  '<iframe
+      src="images/interactive/interactive_plot_MMR_waterbalans_wind_saliniteit_20261204.html"
       width="100%"
       height="1200px"
       style="border:none;">
