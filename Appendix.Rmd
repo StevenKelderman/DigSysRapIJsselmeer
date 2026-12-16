@@ -18,6 +18,29 @@
 
 # Overzicht gebruikte data {#data}
 
+## Water- en zoutbalansen
+### Brondata
+De basis voor de figuren in deze digitale systeemrapportage IJsselmeergebied bestaat uit de water- en zoutbalansen van het IJsselmeer, Markermeer en de Randmeren. Deze balansen zijn opgesteld door RURA-Arnhem en Deltares en beschreven in de memo Update database IJsselmeer - data 2022_ P231116R_2023_11-04-2024. Ze zijn samengesteld uit gegevens van de betrokken waterbeheerders over aan- en afvoerlocaties in en rond het IJsselmeergebied.
+
+Een voordeel van de balansen is dat ze veel relevante locaties omvatten en samen een breed beeld van het watersysteem geven. De gegevens zijn echter niet publiek beschikbaar in een eenvoudig herbruikbaar formaat. Hoewel voor sommige posten een langere periode beschikbaar is, tonen de figuren in deze rapportage momenteel alleen gegevens van 2018 tot en met 2022.
+
+### Weergave in de rapportage
+De waterbalans wordt op dagbasis weergegeven. De posten worden per datum samengebracht en ingedeeld als in- of uitstroom. Het gaat onder meer om de afvoer van de IJssel bij Olst, de spui via de Lorentz- en Stevinsluizen, de aan- en afvoer bij de Houtribsluizen en Krabbersgatsluizen, overige regionale aan- en afvoer, berging, neerslag en verdamping.
+
+De aangeleverde debieten zijn uitgedrukt in miljoen m³ per dag en worden voor de figuren omgerekend naar m³/s. Daarnaast tonen de figuren de maandelijkse verdeling van de aan- en afvoer.
+
+## Meetreeksen uit WADAR
+### Brondata
+Als aanvullende bron worden meetreeksen van Rijkswaterstaat uit de WADAR-database gebruikt voor debieten, windsnelheid, windrichting en chlorideconcentraties. De gegevens kunnen via een API worden opgehaald, onder meer met de Data Distributie Laag van Rijkswaterstaat. Voor verschillende meetlocaties zijn reeksen over een langere periode beschikbaar. WADAR biedt daarmee een toegankelijke aanvulling op de balansen en maakt het mogelijk ontwikkelingen over een langere tijd te bekijken.
+
+WADAR bevat alleen meetlocaties van Rijkswaterstaat. Locaties van andere waterbeheerders, die wel relevant zijn voor het IJsselmeergebied, ontbreken daardoor. De WADAR-reeksen vervangen de balansen dus niet: ze bieden een aanvullende meetbron, maar bestrijken niet alle locaties die in de balans zijn opgenomen.
+
+### Reeksen en meetlocaties
+De zoutfiguren tonen gemeten chlorideconcentraties in mg/l. Waar beschikbaar worden metingen op verschillende dieptes afzonderlijk weergegeven. De gebruikte locaties omvatten onder meer Andijk en PWN/WRK III, meetpunten bij Den Oever en Kornwerderzand, Vrouwezand en gemaal Lely in het IJsselmeer, en meetpunten bij gemaal Blocq van Kuffeler, gemaal Zeeburg, Schellingwouderbrug en Schellingwoude in het Markermeer. De windreeks toont snelheid en richting bij Stavoren. Voor de zoutfiguren worden naast de WADAR-metingen ook aangeleverde dagelijkse chloridegegevens gebruikt.
+
+## Ontbrekende waarden
+Ontbrekende waarden in de figuren betekenen dat voor die locatie of periode geen gegevens beschikbaar zijn; ze betekenen niet dat de gemeten waarde nul is.
+
 # Aannvullende figuren (#extrafiguren)
 ## Water {#water}
 Deze paragraaf beschrijft de verschillende componenten van de waterbalans van het IJsselmeer. Eerst worden de verschillende posten van wateraanvoer en -afvoer afzondelijk gepresenteerd. Vervolgens worden deze componenten samengebracht in één waterbalans op dagbasis voor de jaren 2018 t/m 2022. 
