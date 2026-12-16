@@ -11,6 +11,7 @@ fig:bodemligging
 fig:QIJ-QL
 fig:waterbalans
 fig:zoutbalans
+fig:zouttransportsluizen
 fig:vismigratiekalender
 fig:01-Debiet-IJssel
 fig:02-Debiet-Lorentzsluizen
