@@ -55,7 +55,7 @@ leaflet::leaflet(WQlocations_IJS) %>%
 ```{r YMR, echo=FALSE, results='asis'}
 cat(
   '<iframe
-      src="images/interactive/interactive_plot_YMR_waterbalans_wind_saliniteit_20261204.html"
+      src="images/interactive/interactive_plot_YMR_waterbalans_wind_saliniteit_20261216.html"
       width="100%"
       height="1200px"
       style="border:none;">
@@ -66,7 +66,7 @@ cat(
 ```{r MMR, echo=FALSE, results='asis'}
 cat(
   '<iframe
-      src="images/interactive/interactive_plot_MMR_waterbalans_wind_saliniteit_20261204.html"
+      src="images/interactive/interactive_plot_MMR_waterbalans_wind_saliniteit_20261216.html"
       width="100%"
       height="1200px"
       style="border:none;">
