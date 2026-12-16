@@ -1,4 +1,5 @@
-
+# Legacy Waddenzee settings: verify stations, water bodies and paths before reuse
+# for IJsselmeergebied analyses. The current report does not select data here.
 
 runonline = T
 local = F
