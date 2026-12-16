@@ -23,6 +23,14 @@ Naast het bundelen van systeemkennis is het doel om de effecten van ingrepen en 
 
 ## Verwerkte gegevens
 
+De figuren in deze digitale systeemrapportage van het IJsselmeergebied zijn gebaseerd op de water- en zoutbalansen van het IJsselmeer, Markermeer en de Randmeren, opgesteld door RURA-Arnhem en Deltares. Deze balansen zijn samengesteld uit gegevens van de betrokken waterbeheerders en geven een breed beeld van de wateraanvoer en -afvoer in het gebied. De figuren tonen momenteel gegevens over de periode 2018 tot en met 2022.
+
+Als aanvulling worden meetreeksen van Rijkswaterstaat uit de WADAR-database gebruikt voor debieten, windsnelheid, windrichting en chlorideconcentraties. Deze meetreeksen maken het mogelijk om voor verschillende locaties ontwikkelingen over een langere periode te bekijken.
+
+De twee databronnen vullen elkaar aan: de water- en zoutbalansen bieden een breed overzicht van het watersysteem, terwijl WADAR aanvullende meetgegevens en langere tijdreeksen beschikbaar stelt. WADAR bevat echter uitsluitend meetlocaties van Rijkswaterstaat en dekt daardoor niet alle locaties uit de balansen.
+
+Ontbrekende waarden in de figuren betekenen dat voor de betreffende locatie of periode geen gegevens beschikbaar zijn, niet dat de waarde nul is.
+
 ## Leeswijzer
 Deze rapportage bestaat uit twee samenhangende delen: een dynamisch deel in Hoofdstuk \@ref(meetdata) en een statisch deel in Hoofdstuk \@ref(systeemanalyse).
 
