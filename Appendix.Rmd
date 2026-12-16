@@ -197,7 +197,7 @@ knitr::include_graphics("images/saliniteit/WADAR_chloride_Andijk_20260824.png")
 ```
 
 ```{r 01-Zout-PWN, echo=FALSE, fig.cap="Chloride PWN"}
-knitr::include_graphics("images/saliniteit/carlijn_chloride_PWN_WRK_III_20260824.png")
+knitr::include_graphics("images/saliniteit/carlijn_chloride_YMR_PWN_&_WRK_III_20260824.png")
 ```
 
 ```{r 02-Zout-Den-oever-IJsselmeer-binnenhaven, echo=FALSE, fig.cap="Chloride Den Oever binnenhaven"}
@@ -249,25 +249,25 @@ knitr::include_graphics("images/saliniteit/WADAR_chloride_Vrouwezand_meetpaal_20
 ```
 
 ```{r 14-Zout-gemaal-Lely, echo=FALSE, fig.cap="Chloride gemaal Lely"}
-knitr::include_graphics("images/saliniteit/carlijn_chloride_gemaal_Lely_Hollands_Kroon_HHNK_20260824.png")
+knitr::include_graphics("images/saliniteit/carlijn_chloride_YMR_gemaal_Lely_Hollands_Kroon_HHNK_20260824.png")
 ```
 
 ### Markermeer
 
 ```{r 01-Zout-Blocq-van-Kuffeler-hoog, echo=FALSE, fig.cap="Chloride Blocq-van-Kuffeler-hoog"}
-knitr::include_graphics("images/saliniteit/carlijn_chloride_gemaal_Blocq_van_Kuffeler_hoog_20260824.png")
+knitr::include_graphics("images/saliniteit/carlijn_chloride_MMR_gemaal_Blocq_van_Kuffeler_hoog_20260824.png")
 ```
 
 ```{r 02-Zout-Blocq-van-Kuffeler-laag, echo=FALSE, fig.cap="Chloride Blocq-van-Kuffeler-laag"}
-knitr::include_graphics("images/saliniteit/carlijn_chloride_gemaal_Blocq_van_Kuffeler_laag_20260824.png")
+knitr::include_graphics("images/saliniteit/carlijn_chloride_MMR_gemaal_Blocq_van_Kuffeler_laag_20260824.png")
 ```
 
 ```{r 03-Zout-gemaal-zeeburg-aanvoer, echo=FALSE, fig.cap="Chloride gemaal-zeeburg-aanvoer"}
-knitr::include_graphics("images/saliniteit/carlijn_chloride_gemaal_Zeeburg_aanvoer_Amsterdam_20260824.png")
+knitr::include_graphics("images/saliniteit/carlijn_chloride_MMR_gemaal_Zeeburg_aanvoer_Amsterdam_20260824.png")
 ```
 
 ```{r 04-Zout-gemaal-zeeburg-afvoer, echo=FALSE, fig.cap="Chloride gemaal-zeeburg-afvoer"}
-knitr::include_graphics("images/saliniteit/carlijn_chloride_gemaal_Zeeburg_afvoer_Amsterdam_20260824.png")
+knitr::include_graphics("images/saliniteit/carlijn_chloride_MMR_gemaal_Zeeburg_afvoer_Amsterdam_20260824.png")
 ```
 
 ```{r 05-Zout-Oranjesluizen, echo=FALSE, fig.cap="Chloride Schellingwoudebrug"}
@@ -275,7 +275,7 @@ knitr::include_graphics("images/saliniteit/WADAR_chloride_Amsterdam_Schellingwou
 ```
 
 ```{r 06-Zout-Schellingwoude, echo=FALSE, fig.cap="Chloride Oranjesluizen/Schellingerwoude"}
-knitr::include_graphics("images/saliniteit/carlijn_chloride_spui_Schellingwoude_20260824.png")
+knitr::include_graphics("images/saliniteit/carlijn_chloride_MMR_spui_Schellingwoude_20260824.png")
 ```
 
 
