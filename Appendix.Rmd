@@ -203,7 +203,7 @@ cat(
 De onderstaande figuren tonen de gemeten chlorideconcentraties op verschillende dieptes voor de volgende meetpunten: Andijk, PWN, Den Oever (IJsselmeer binnenhaven; spuisluis binnen; Waddenzee voorhaven kolk; IJsselmeer Vaargeul; Stevinsluizen zuid), Kornwerderzand (IJsselmeer binnenhaven; Waddenzee voorhaven kolk; IJsselmeer Middelgronden; IJsselmeer spui; IJsselmeer vaargeul; Spuihaven zuid), Vrouwezand, Gemaal Lely, Gemaal Blocq van Kuffeler (hoog; laag), Gemaal Zeeburg, Schellingwouderbrug en Spui Schellingwoude. Wanneer er geen data te zien zijn, betekent dit dat deze gegevens niet beschikbaar zijn.
 
 
-```{r zoutbalans, echo=FALSE}
+```{r zoutbalans_app, echo=FALSE}
 #  imgs <- list.files(
 #    "images/saliniteit",
 #    pattern = "\\.png$",
