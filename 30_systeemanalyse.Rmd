@@ -1,3 +1,7 @@
+------------------------------------------------------------------------
+
+editor_options: markdown: wrap: 72 ---
+
 \newpage
 
 # Systeembeschrijving, processen en beheermaatregelen {#systeemanalyse}
@@ -6,131 +10,133 @@
 
 theme_wq = theme_bw()
 ```
+
 Dit hoofdstuk beschrijft de werking van het watersysteem, de belangrijkste fysische processen, relevante bedreigingen en risico’s, en mogelijke beheermaatregelen en handelingsperspectieven. Dit deel vormt de inhoudelijke basis voor de interpretatie van de gegevens in het dynamische deel (Hoofdstuk \@ref(systeemanalyse)).
 
 ## Systeembeschrijving
 
 ### Beschrijving watersysteem
-Het IJsselmeergebied is het grootste zoetwaterreservoir van Nederland en vervult een belangrijke functie binnen het nationale waterbeheer. Het gebied bestaat uit het IJsselmeer, het Markermeer en de Randmeren (zie Figuur \@ref(fig:overzichtskaart)). Deze rapportage richt zich primair op de verzilting van het IJsselmeer en voor zover kennis en data bekend is, wordt het Markermeer ook meegenomen.
 
+Het IJsselmeergebied is het grootste zoetwaterreservoir van Nederland en vervult een belangrijke functie binnen het nationale waterbeheer. Het gebied bestaat uit het IJsselmeer, het Markermeer en de Randmeren (zie Figuur \@ref(fig:overzichtskaart)). Deze rapportage richt zich primair op de verzilting van het IJsselmeer en voor zover kennis en data bekend is, wordt het Markermeer ook meegenomen.
 
 ```{r overzichtskaart, echo=FALSE, out.width="60%", fig.cap="Overzichtskaart IJsselmeergebied. Bron: Ministerie van Infrastructuur en Waterstaat (2024)."}
 knitr::include_graphics("images/overzichtskaart.png")
 ```
 
+Het IJsselmeer staat via verschillende verbindingen in contact met de omliggende watersystemen:
 
-Het IJsselmeer staat via verschillende verbindingen in contact met de omliggende watersystemen: 
+- De Waddenzee, via de sluiscomplexen in de Afsluitdijk: de Stevinsluizen bij Den Oever en de Lorentzsluizen bij Kornwerderzand. Beide complexen omvatten zowel schutsluizen als spuisluizen. Bij Den Oever ligt één schutsluis: de Stevinsluis. Bij Kornwerderzand liggen de Grote en Kleine Sluis. Daarnaast vindt in beide complexen waterafvoer plaats via de spuisluizen. In de toekomst vormt ook de Vismigratierivier[\^4] een verbinding tussen de Waddenzee en het IJsselmeer.
 
-•	De Waddenzee, via de sluiscomplexen in de Afsluitdijk: de Stevinsluizen bij Den Oever en de Lorentzsluizen bij Kornwerderzand. Beide complexen omvatten zowel schutsluizen als spuisluizen. Bij Den Oever ligt één schutsluis: de Stevinsluis. Bij Kornwerderzand liggen de Grote en Kleine Sluis. Daarnaast vindt in beide complexen waterafvoer plaats via de spuisluizen. In de toekomst vormt ook de Vismigratierivier[^1] een verbinding tussen de Waddenzee en het IJsselmeer.
-•	Het Markermeer, via de sluiscomplexen in de Houtribdijk: de Houtribsluizen bij Lelystad en het Krabbersgat-complex bij Enkhuizen. Beide complexen omvatten zowel schutsluizen als spuisluizen. Bij Lelystad liggen twee grote schutsluizen en een spuisluis. Bij Enkhuizen liggen de oudere Krabbersgatsluis (met bijbehorende spuisluis) en het Naviduct Krabbersgat, een dubbele schutsluis waarbij het wegverkeer onder de scheepvaart door rijdt.
-•	Het Ketelmeer, via de open verbinding bij de Ketelbrug. Via het Ketelmeer stroomt de IJssel het IJsselmeer in. 
+- Het Markermeer, via de sluiscomplexen in de Houtribdijk: de Houtribsluizen bij Lelystad en het Krabbersgat-complex bij Enkhuizen. Beide complexen omvatten zowel schutsluizen als spuisluizen. Bij Lelystad liggen twee grote schutsluizen en een spuisluis. Bij Enkhuizen liggen de oudere Krabbersgatsluis (met bijbehorende spuisluis) en het Naviduct Krabbersgat, een dubbele schutsluis waarbij het wegverkeer onder de scheepvaart door rijdt.
 
+- Het Ketelmeer, via de open verbinding bij de Ketelbrug. Via het Ketelmeer stroomt de IJssel het IJsselmeer in.
 
 Het Markermeer (inclusief het zuidelijk gelegen IJmeer) staat in verbinding met:
 
-•	Het IJsselmeer, via de sluiscomplexen in de Houtribdijk (hierboven uitgebreider toegelicht).
-•	Het Noordzeekanaal (NZK), via het sluizencomplex Schellingwoude. Dit complex bestaat uit vier schutsluizen voor de scheepvaart (de drie Oranjesluizen en de grote Prins Willem-Alexandersluis), drie vispassages en spuisluizen om zoet water uit het IJmeer in te laten voor het doorspoelen en op peil houden van het NZK.
-•	Het Gooimeer (en de overige randmeren), via een open verbinding bij de Hollandse Brug tussen Muiderberg en Almere.
+- Het IJsselmeer, via de sluiscomplexen in de Houtribdijk (hierboven uitgebreider toegelicht).
 
-[^1] Dit betreft een kilometerslange slingerende rivier, dwars door de Afsluitdijk, die naar verwachting in 2027 gereed zal zijn. Zie https://vismigratierivier.nl/. 
+- Het Noordzeekanaal (NZK), via het sluizencomplex Schellingwoude. Dit complex bestaat uit vier schutsluizen voor de scheepvaart (de drie Oranjesluizen en de grote Prins Willem-Alexandersluis), drie vispassages en spuisluizen om zoet water uit het IJmeer in te laten voor het doorspoelen en op peil houden van het NZK.
+
+- Het Gooimeer (en de overige randmeren), via een open verbinding bij de Hollandse Brug tussen Muiderberg en Almere.
+
+[\^4] Dit betreft een kilometerslange slingerende rivier, dwars door de Afsluitdijk, die naar verwachting in 2027 gereed zal zijn. Zie <https://vismigratierivier.nl/>.
 
 ### Functies
+
 Het IJsselmeergebied vervult verschillende functies, die hieronder verder worden toegelicht.
 
 <u>**Waterbeheer en waterveiligheid:**</u>
 
 De meren fungeren als buffer en bieden ruimte voor tijdelijke waterberging tijdens perioden met hoge rivierafvoeren en extreme neerslag. Actief peilbeheer maakt dit mogelijk door het peil in de winter preventief te verlagen. In de zomer wordt het peil juist flexibel verhoogd om een zoetwatervoorraad op te bouwen tegen droogte en verzilting.
 
-
 <u>**Natuur, scheepvaart en recreatie:**</u>
 
 Het IJsselmeergebied vervult belangrijke functies voor natuur, scheepvaart en recreatie. Het gebied herbergt beschermde natuur en diersoorten, verbindt de binnenwateren met de Waddenzee en biedt ruimte aan beroepsvaart, pleziervaart en diverse vormen van water- en oeverrecreatie. Scheepvaart en recreatie zijn ook van belang voor het zoutbeheer: het schutten van beroeps- en recreatievaart via de Afsluitdijk draagt bij aan de zoutindringing in het IJsselmeer. Het beperken van het aantal schuttingen om de zoutlast te verminderen vraagt daarom om een afweging tussen verziltingsbestrijding en de bereikbaarheid en doorstroming voor de scheepvaart, waaronder de recreatievaart.
 
-
 <u>**Zoetwatervoorziening:**</u>
 
-Het IJsselmeer en Markermeer vervullen een belangrijke functie voor de zoetwatervoorziening van een groot deel van West-, Noord- en Oost-Nederland. De meren vormen een zoetwaterbuffer voor drinkwaterproductie, landbouw, industrie en het doorspoelen van regionale watersystemen. 
+Het IJsselmeer en Markermeer vervullen een belangrijke functie voor de zoetwatervoorziening van een groot deel van West-, Noord- en Oost-Nederland. De meren vormen een zoetwaterbuffer voor drinkwaterproductie, landbouw, industrie en het doorspoelen van regionale watersystemen.
 
 Een belangrijke drinkwaterinname bevindt zich bij Andijk, waar drinkwaterbedrijf PWN oppervlaktewater uit het IJsselmeer gebruikt voor de productie van drinkwater. Ongeveer 70% van het drinkwater voor Noord-Holland, met uitzondering van Amsterdam, komt hiervandaan. Daarmee zijn circa 1,1 miljoen inwoners afhankelijk van deze inname (Rijkswaterstaat, 2021a). Daarnaast wordt op deze locatie proceswater geproduceerd voor industrieel gebruik. Voor zowel het ingenomen oppervlaktewater als het geproduceerde drinkwater geldt een jaargemiddelde chloridenorm van 150 mg/l (Rijkswaterstaat, 2021a). De omgang met tijdelijke overschrijdingen van deze norm is vastgelegd in de Handleiding Normering Chloride Drinkwater(bronnen).
 
 Het Markermeer speelt een belangrijke rol voor de zoetwatervoorziening van het Hoogheemraadschap Hollands Noorderkwartier en Waterschap Amstel, Gooi en Vecht. Hoewel de huidige waterkwaliteit niet volledig voldoet aan de normen voor drinkwaterproductie, is het Markermeer wel aangewezen als strategische reserve voor toekomstige drinkwatervoorziening (Rijkswaterstaat, 2021a).
 
-
 <u>**Visserij en visbeheer:**</u>
 
 Het IJsselmeer en Markermeer vervullen een functie voor de beroepsvisserij en het visbeheer. Rijkswaterstaat staat gesteld voor de taak om vismigratie via de Afsluitdijk mogelijk te maken (Europese Kaderrichtlijn Water) en heeft daarvoor verschillende beheeropties:
 
-•	Spuien met vis: de deuren van de spuisluizen worden (bij laagwater Waddenzee) op een kier gezet. Hierdoor kunnen sterke zwemmers tegen de stroming in van de Waddenzee naar het IJsselmeer zwemmen;
-•	Visvriendelijk spuisluisbeheer: een aantal spuikokers gaan enkele minuten voorafgaand aan de spui al open; 
-•	Visvriendelijk schutten: de deuren van de scheepvaartsluizen worden in de nacht om en om enige tijd open gezet; 
-•	Vismigratierivier: dit wordt een kilometerslange slingerende rivier, dwars door de Afsluitdijk. Hierdoor kunnen trekvissen van de Waddenzee naar het IJsselmeer zwemmen. Naar verwachting zwemmen de eerste vissen in 2027 door de Vismigratierivier (zie https://vismigratierivier.nl/).
+- Spuien met vis: de deuren van de spuisluizen worden (bij laagwater Waddenzee) op een kier gezet. Hierdoor kunnen sterke zwemmers tegen de stroming in van de Waddenzee naar het IJsselmeer zwemmen;
+
+- Visvriendelijk spuisluisbeheer: een aantal spuikokers gaan enkele minuten voorafgaand aan de spui al open;
+
+- Visvriendelijk schutten: de deuren van de scheepvaartsluizen worden in de nacht om en om enige tijd open gezet;
+
+- Vismigratierivier: dit wordt een kilometerslange slingerende rivier, dwars door de Afsluitdijk. Hierdoor kunnen trekvissen van de Waddenzee naar het IJsselmeer zwemmen. Naar verwachting zwemmen de eerste vissen in 2027 door de Vismigratierivier (zie <https://vismigratierivier.nl/>).
 
 Aanvullend op deze beheeropties onderzoekt HKV sinds 2026 binnen het project Vis en Verziltingsmaatregelen Den Oever (VVZDO) de haalbaarheid van een ‘waarschuwingszone’ voor zoetwatervis bij Den Oever. Het idee is om via de spuisluizen gecontroleerd zout water in te laten. De zo ontstane zoute bel zou zoetwatervissen op afstand van het spuicomplex moeten houden en daarmee het risico op uitspoeling tijdens het spuien moeten verkleinen (Witteveen+Bos, 2024).
 
 ### Peilbeheer
+
 Het meerpeil is de ruimtelijk gemiddelde waterstand van het IJsselmeer. Rijkswaterstaat regelt dit via peilbeheer, zodat het IJsselmeergebied zijn functies voor waterhuishouding en waterveiligheid kan vervullen. Hiervoor wordt water via de Afsluitdijk afgevoerd met spuisluizen bij Den Oever en Kornwerderzand en, sinds najaar 2026, ook met pompen bij Den Oever.
 
-Sinds 7 februari 2019 stuurt Rijkswaterstaat in het IJsselmeergebied niet meer op een vast peil, maar wordt er een flexibel peil gebruikt, met een onder- en bovengrens waarbinnen het peil mag fluctueren (Rijkswaterstaat, 2018a). Figuur \@ref(fig:peilverloop) toont dit beoogde peilverloop voor het IJsselmeer, Markermeer en de Veluwerandmeren. 
+Sinds 7 februari 2019 stuurt Rijkswaterstaat in het IJsselmeergebied niet meer op een vast peil, maar wordt er een flexibel peil gebruikt, met een onder- en bovengrens waarbinnen het peil mag fluctueren (Rijkswaterstaat, 2018a). Figuur \@ref(fig:peilverloop) toont dit beoogde peilverloop voor het IJsselmeer, Markermeer en de Veluwerandmeren.
 
 In de zomer zijn de bandbreedtes van IJsselmeer en Markermeer gelijk (tussen de -0,10 m NAP en -0,30 m NAP), maar de voorjaarsopzet vindt in het Markermeer later plaats vanwege de waterveiligheid. De Veluwerandmeren hebben een iets hoger peil om de afvoer naar het Markermeer te bevorderen.
 
-In de winter wordt gestreefd naar een lager meerpeil van minimaal –0,40 m NAP voor het IJsselmeer en Markermeer. Dit biedt extra ruimte om tijdelijk water te bergen bij bijvoorbeeld hoge IJsselafvoeren en maakt regionale afvoer naar het IJsselmeergebied eenvoudiger. 
-
+In de winter wordt gestreefd naar een lager meerpeil van minimaal –0,40 m NAP voor het IJsselmeer en Markermeer. Dit biedt extra ruimte om tijdelijk water te bergen bij bijvoorbeeld hoge IJsselafvoeren en maakt regionale afvoer naar het IJsselmeergebied eenvoudiger.
 
 ```{r peilverloop, echo=FALSE, out.width="60%", fig.cap="Bandbreedte voor het peilbeheer en beoogd peilverloop voor het IJsselmeer (bovenste afbeelding), het Markermeer (middelste afbeelding) en de Veluwerandmeren (onderste afbeelding). Bron: Rijkswaterstaat (2018)."}
 knitr::include_graphics("images/beoogd-peilverloop.png")
 ```
 
 ### Bodemligging
-Figuur \@ref(fig:bodemligging) toont de bodemligging van het IJsselmeergebied. Het IJsselmeer heeft een overwegend vlakke bodem met een gemiddelde diepte van circa 4 tot 5 meter, afgewisseld met diepere voormalige getijdegeulen, vaargeulen en lokale erosiekuilen nabij de spuisluizen in de Afsluitdijk. Deze diepteverschillen beïnvloeden zowel de verspreiding als de verblijftijd van zout in het systeem. Zout water hoopt zich op in de diepere delen. De erosiekuilen bij Den Oever en Kornwerderzand fungeren als tijdelijke zoutberging, terwijl de geulen routes kunnen vormen voor verdere verspreiding over het meer. In de ondiepere delen kan de wind gemakkelijker de volledige waterkolom mengen, waardoor zout vanuit de onderlaag naar de bovenlaag wordt gemengd.
 
+Figuur \@ref(fig:bodemligging) toont de bodemligging van het IJsselmeergebied. Het IJsselmeer heeft een overwegend vlakke bodem met een gemiddelde diepte van circa 4 tot 5 meter, afgewisseld met diepere voormalige getijdegeulen, vaargeulen en lokale erosiekuilen nabij de spuisluizen in de Afsluitdijk. Deze diepteverschillen beïnvloeden zowel de verspreiding als de verblijftijd van zout in het systeem. Zout water hoopt zich op in de diepere delen. De erosiekuilen bij Den Oever en Kornwerderzand fungeren als tijdelijke zoutberging, terwijl de geulen routes kunnen vormen voor verdere verspreiding over het meer. In de ondiepere delen kan de wind gemakkelijker de volledige waterkolom mengen, waardoor zout vanuit de onderlaag naar de bovenlaag wordt gemengd.
 
 ```{r bodemligging, echo=FALSE, out.width="60%", fig.cap="Kaart van de bodemligging van het IJsselmeer. Gebaseerd op Algemeen Dieptebestand IJsselmeergebied 2022. Voor voldoende contrast is de legenda begrensd op -8 m NAP. Lokaal ligt de bodem van het IJsselmeergebied dieper."}
 knitr::include_graphics("images/bodemligging.png")
 ```
 
 ### Water aan- en afvoer
+
 <u>**Afvoer IJssel:**</u>
 
 In droge perioden is de IJssel de belangrijkste bron van water voor het IJsselmeer en indirect ook voor het Markermeer. De IJsselafvoer hangt af van de Bovenrijnafvoer bij Lobith en kan in enige mate worden gestuurd door stuw Driel. Volgens het stuwprogramma sluit de stuw geleidelijk zodra de afvoer bij Lobith daalt tot circa 2600 m<sup>3</sup>/s. Daarmee wordt de afvoer naar de IJssel zo lang mogelijk op ten minste 285 m<sup>3</sup>/s gehouden. Onder de 1700 m<sup>3</sup>/s bij Lobith zijn de vizierschuiven volledig gesloten en stroomt vrijwel al het water uit het Pannerdensch Kanaal naar de IJssel. De IJsselafvoer daalt dan mee met de Bovenrijnafvoer. De meetpunten in Figuur \@ref(fig:QIJ-QL) laten zien dat de IJsselafvoer in de praktijk kan afwijken van de theoretische relatie volgens het stuwprogramma.
-
 
 ```{r QIJ-QL, echo=FALSE, out.width="60%", fig.cap="Relatie tussen de afvoer bij Lobith en de afvoer naar de IJssel bij de IJsselkop voor LMW-metingen (2013 t/m 2021), modelresultaten (REF2017-IRM huidig) en het stuwprogramma 2016. Bron: Hydrologic (2022)."}
 knitr::include_graphics("images/qij-ql.png")
 ```
 
-
 <u>**Spuisluizen Afsluitdijk:**</u>
 
-Het meeste water uit het IJsselmeer stroomt via de spuisluizen bij Den Oever en Kornwerderzand onder vrij verval naar de Waddenzee. De spuikokers gaan open zodra de waterstand op de Waddenzee 0,1 m lager is dan die op het IJsselmeer. Ze sluiten als het verschil weer is afgenomen tot circa 0,1 m. De bestaande Stevinsluizen bij Den Oever hebben drie spuigroepen en de Lorentzsluizen bij Kornwerderzand twee. Elke spuigroep telt vijf kokers van 12 m breed, gescheiden door tussenpijlers van 4 m breed (Deltares, 2024). 
+Het meeste water uit het IJsselmeer stroomt via de spuisluizen bij Den Oever en Kornwerderzand onder vrij verval naar de Waddenzee. De spuikokers gaan open zodra de waterstand op de Waddenzee 0,1 m lager is dan die op het IJsselmeer. Ze sluiten als het verschil weer is afgenomen tot circa 0,1 m. De bestaande Stevinsluizen bij Den Oever hebben drie spuigroepen en de Lorentzsluizen bij Kornwerderzand twee. Elke spuigroep telt vijf kokers van 12 m breed, gescheiden door tussenpijlers van 4 m breed (Deltares, 2024).
 
-Op 1 oktober 2026 zijn bij Den Oever de nieuwe spuisluizen en het nieuwe gemaal officieel in gebruik genomen. De nieuwe sluizen tellen twee spuigroepen van elk vier kokers. Het gemaal heeft zes pompen met een gezamenlijke capaciteit van 275 m<sup>3</sup>/s (Rijkswaterstaat, 2026). 
-
+Op 1 oktober 2026 zijn bij Den Oever de nieuwe spuisluizen en het nieuwe gemaal officieel in gebruik genomen. De nieuwe sluizen tellen twee spuigroepen van elk vier kokers. Het gemaal heeft zes pompen met een gezamenlijke capaciteit van 275 m<sup>3</sup>/s (Rijkswaterstaat, 2026).
 
 <u>**Spuisluizen Houtribdijk:**</u>
 
 Via de Houtribsluizen bij Lelystad en de Krabbersgatsluizen bij Enkhuizen wordt water uitgewisseld tussen het IJsselmeer en het Markermeer. Bij een grote watervraag ontvangt het Markermeer water uit het IJsselmeer. Bij een beperkte watervraag wordt overtollig water uit het Markermeer via het IJsselmeer afgevoerd. Voor het IJsselmeer betekent deze uitwisseling in de winter een netto aanvoer van water en in de zomer een afvoer.
 
-
 <u>**Neerslag en verdamping:**</u>
 
 Ook neerslag en verdamping hebben een invloed op het meerpeil. De gemiddelde hoeveelheid neerslag in Nederland is ongeveer 800 à 900 mm/jaar, met de natste maanden (ongeveer 80 mm/maand) tussen augustus en december, en de droogste maanden (ongeveer 40 à 60 mm/maand) in het voorjaar (Rijkswaterstaat, 2021a).
 
-Op een typische warme zomerdag verdampt 0,3 tot 0,4 cm water (Rijkswaterstaat, 2021a), wat overeenkomt met 90 tot 120 mm per maand als dit tempo aanhoudt. In droge zomerperioden verliest het IJsselmeer netto water door verdamping. In de winter is er juist een neerslagoverschot van ongeveer 60 à 70 mm/maand (Rijkswaterstaat, 2020a). 
-
+Op een typische warme zomerdag verdampt 0,3 tot 0,4 cm water (Rijkswaterstaat, 2021a), wat overeenkomt met 90 tot 120 mm per maand als dit tempo aanhoudt. In droge zomerperioden verliest het IJsselmeer netto water door verdamping. In de winter is er juist een neerslagoverschot van ongeveer 60 à 70 mm/maand (Rijkswaterstaat, 2020a).
 
 <u>**Regionale watervraag en lozingen:**</u>
 
 De regionale watervraag is zeer afhankelijk van het weer (neerslag, temperatuur). De regionale watervraag is vooral groot tijdens droge perioden, wanneer neerslagtekorten oplopen en de natuurlijke aanvoer van zoet water afneemt. Bij hevige neerslag wordt er meer overtollig water door de regio’s geloosd op het IJsselmeer en Markermeer.
 
 ### Zoutbeheer
-De meest bepalende chloridenorm voor het beheer van het IJsselmeer heeft betrekking op het innamepunt bij Andijk. Daar moet de jaargemiddelde chlorideconcentratie onder 150 mg/l blijven. Op dagbasis mag de chlorideconcentratie oplopen tot 200 mg/l, mits dit niet langer dan 30 dagen aanhoudt én aan de jaargemiddelde norm voor drinkwater wordt voldaan (Rijkswaterstaat, 2021a). 
+
+De meest bepalende chloridenorm voor het beheer van het IJsselmeer heeft betrekking op het innamepunt bij Andijk. Daar moet de jaargemiddelde chlorideconcentratie onder 150 mg/l blijven. Op dagbasis mag de chlorideconcentratie oplopen tot 200 mg/l, mits dit niet langer dan 30 dagen aanhoudt én aan de jaargemiddelde norm voor drinkwater wordt voldaan (Rijkswaterstaat, 2021a).
 
 Een van de doelen van het operationele waterbeheer is het beperken van zoutverspreiding in het IJsselmeer. Een groot deel van het zout komt het IJsselmeer in via de schut- en spuisluizen in de Afsluitdijk. Dit komt deels door dagelijks gebruik (o.a. schutverliezen, kolkuitwisseling), deels als gevolg van lekkage, en deels door maatregelen om vismigratie te bevorderen. Ook de IJssel, regionale watersystemen en zoute kwel voeren zout aan. Verdamping voegt geen zout toe, maar verhoogt wel de zoutconcentratie. Bij lage IJsselafvoeren neemt de achtergrondconcentratie van chloride toe. Onder dergelijke omstandigheden kan het water in het meer niet verder worden verdund dan de verhoogde chlorideconcentratie van het instromende rivierwater. Als deze situatie lange tijd aanhoudt, kan dit een aandachtspunt zijn voor de gebruiksfuncties op het IJsselmeer (en ook voor het Markermeer), waarbij de drinkwatervoorziening (innamelocatie Andijk) het meest bepalend is.
 
-Verhoogde chlorideconcentraties op het Markermeer komen met name door de afvoer van zout kwelwater vanuit Flevoland en het Noordzeekanaal (vistrap, schutverliezen bij een lage of gelijke Markermeer waterstand en kolkuitwisseling). Het afvoeren van Markermeerwater via de Oranjesluizen (uitwateringssluis) en het Noordzeekanaal kan bijdragen aan de doorspoeling van het Markermeer. 
+Verhoogde chlorideconcentraties op het Markermeer komen met name door de afvoer van zout kwelwater vanuit Flevoland en het Noordzeekanaal (vistrap, schutverliezen bij een lage of gelijke Markermeer waterstand en kolkuitwisseling). Het afvoeren van Markermeerwater via de Oranjesluizen (uitwateringssluis) en het Noordzeekanaal kan bijdragen aan de doorspoeling van het Markermeer.
 
 ### Water- en zoutbalans
+
 Voor 2021 is een maandelijkse water- en zoutbalans beschikbaar, opgesteld met de macro BALANS (Rura-Arnhem, 2023). Deze balansen bevatten sluitfouten, maar geven wel inzicht in de belangrijkste posten en hun bijdragen in een droge periode. In deze paragraaf wordt gekeken naar september 2021, omdat dit de droogste maand was van 2021, met een gemiddelde IJsselafvoer van minder dan 300 m<sup>3</sup>/s. In 2018 en 2022 kwamen veel drogere perioden voor, met IJsselafvoeren onder 150 m<sup>3</sup>/s. Voor die perioden beschikten wij echter niet over een maandelijkse zoutbalans.
 
 Figuur \@ref(fig:waterbalans) toont de watervraag en het wateraanbod in september 2021 voor zowel het IJsselmeer als Markermeer. In de zomer vormt de regionale watervraag doorgaans een groot deel van de totale vraag van het IJsselmeer (Hydrologic, 2021), hoewel dat in september 2021 relatief meeviel. Ook is veel water nodig om verzilting tegen te gaan door te spuien via de Afsluitdijk. In september 2021 nam spuien driekwart van de totale watervraag voor zijn rekening. Hoeveel water onder verschillende omstandigheden nodig is om verzilting tegen te gaan, is nog onzeker. Deltares (2026b) onderzoekt welke spuistrategie het meest effectief is. Ook verdamping was een belangrijke post, terwijl de watervraag vanuit het Markermeer in 2021 vrijwel verwaarloosbaar was.
@@ -139,25 +145,23 @@ In september 2021 leverde de IJssel het meeste water. Neerslag, aanvoer vanuit h
 
 In september 2021 had het Markermeer een watertekort van circa 15 miljoen m<sup>3. Relatief gezien is dit tekort veel groter dan dat van het IJsselmeer. Verdamping was veruit de grootste post aan de vraagzijde. Water uit het IJsselmeer, neerslag en regionale aanvoer droegen in vergelijkbare mate bij aan het wateraanbod.
 
-
 ```{r waterbalans, echo=FALSE, out.width="60%", fig.cap="Totale watervraag en wateraanbod voor september 2021 voor het IJsselmeer (links) en Markermeer (rechts). Let op de y-as is verschillend voor IJsselmeer en Markermeer. Gebaseerd op de macro BALANS opgestelde water- en zoutbalans (Rura-Arnhem, 2023)."}
 knitr::include_graphics("images/waterbalans.png")
 ```
 
+Figuur \@ref(fig:zoutbalans) toont de zoutlast en zoutafvoer van het IJsselmeer en het Markermeer in september 2021. Op basis van de jaarbalans is in beide zoutbalansen een grote sluitfout aanwezig. Dit betekent dat de data niet het volledige beeld geven. Toch wijst het grote verschil tussen zoutlast en zoutafvoer op oplading van zout in beide meren. De verdeling van de zoutlast van het IJsselmeer komt grofweg overeen met die in Rijkswaterstaat (2021a).
 
-Figuur \@ref(fig:zoutbalans) toont de zoutlast en zoutafvoer van het IJsselmeer en het Markermeer in september 2021. Op basis van de jaarbalans is in beide zoutbalansen een grote sluitfout aanwezig. Dit betekent dat de data niet het volledige beeld geven. Toch wijst het grote verschil tussen zoutlast en zoutafvoer op oplading van zout in beide meren. De verdeling van de zoutlast van het IJsselmeer komt grofweg overeen met die in Rijkswaterstaat (2021a). 
-
-Bovenstroomse aanvoer en de zoutlast door de schutsluizen zijn voor september 2021 de grootste posten voor het IJsselmeer. Hierbij moet wel vermeld worden dat de bovenstroomse aanvoer veel relatief zoet water inbrengt, terwijl het bij de zoutlast door de schutsluizen om aanzienlijk kleinere hoeveelheden water met veel hogere chloridegehaltes gaat. De totale bijdrage van de regionale watersystemen aan de zoutlast op het IJsselmeer is relatief beperkt. Met name vanuit de beheergebieden van Waterschap Zuiderzeeland, Wetterskip Fryslân en het Hoogheemraadschap Hollands Noorderkwartier wordt brak water uitgeslagen waardoor water met een verhoogde chlorideconcentratie op het IJsselmeer komt. 
-
+Bovenstroomse aanvoer en de zoutlast door de schutsluizen zijn voor september 2021 de grootste posten voor het IJsselmeer. Hierbij moet wel vermeld worden dat de bovenstroomse aanvoer veel relatief zoet water inbrengt, terwijl het bij de zoutlast door de schutsluizen om aanzienlijk kleinere hoeveelheden water met veel hogere chloridegehaltes gaat. De totale bijdrage van de regionale watersystemen aan de zoutlast op het IJsselmeer is relatief beperkt. Met name vanuit de beheergebieden van Waterschap Zuiderzeeland, Wetterskip Fryslân en het Hoogheemraadschap Hollands Noorderkwartier wordt brak water uitgeslagen waardoor water met een verhoogde chlorideconcentratie op het IJsselmeer komt.
 
 ```{r zoutbalans, echo=FALSE, out.width="60%", fig.cap="Totale zoutlast en zoutafvoer voor september 2021 voor het IJsselmeer (links) en Markermeer (rechts). Let op de y-as is verschillend voor IJsselmeer en Markermeer. Gebaseerd op de macro BALANS opgestelde water- en zoutbalans (Rura-Arnhem, 2023)."}
 knitr::include_graphics("images/zoutbalans.png")
 ```
 
 ## Belangrijkste fysische processen
+
 <u>**Verspreidingsprocessen:**</u>
 
-Het IJsselmeer is over het algemeen een verticaal goed gemengd systeem door wind en stromingspatronen. Uitzondering hierop zijn de diepe delen vlakbij de Afsluitdijk. Daar bevindt en verplaatst het zoute water zich vooral via de diepere delen. 
+Het IJsselmeer is over het algemeen een verticaal goed gemengd systeem door wind en stromingspatronen. Uitzondering hierop zijn de diepe delen vlakbij de Afsluitdijk. Daar bevindt en verplaatst het zoute water zich vooral via de diepere delen.
 
 Veranderingen in de chlorideconcentratie in het IJsselmeer (en Markermeer) manifesteren zich onder droge omstandigheden op een tijdschaal van weken tot maanden door het grote volume van de meren in verhouding tot de aan- en afvoeren. Dit is zowel een voordeel als een nadeel: een verhoogde zoutlast zorgt voor een relatief trage verhoging van de chlorideconcentratie in het grote volume van het IJsselmeer, maar als de chlorideconcentraties in het meer eenmaal verhoogd zijn, is het handelingsperspectief beperkt en is er veel afvoer nodig voordat het meer is doorgespoeld met zoeter water. Op het Markermeer is de verblijftijd nog hoger dan op het IJsselmeer.
 
@@ -167,82 +171,76 @@ De analyse van de stroomstoring bij Den Oever laat zien dat zout vooral uit de v
 
 Windgedreven stroming in het IJsselmeer verschilt sterk per locatie: stromingen kunnen bijvoorbeeld tegengesteld zijn ten opzichte van de wind. Langs de Noord-Hollandse kust is de transportrichting waarschijnlijk redelijk goed af te leiden uit de windsnelheid en -richting. Verder uit de kust, ten oosten van de vaargeul van Den Oever en van het eiland De Kreupel, en nabij Andijk hangt de stromingsrichting sterk af van lokale verschillen in het windveld. De stroming vertoont vaak complexe driedimensionale patronen, die een 2D-model niet altijd voldoende gedetailleerd weergeeft.
 
-
 <u>**Schutsluizen:**</u>
 
 De schut- en spuisluizen in de Afsluitdijk zijn de grootste bron van zout water op het IJsselmeer. Via de scheepvaartsluizen in de Afsluitdijk komt zout water op het IJsselmeer met name als onderdeel van het schutbedrijf en ook via enige lekkage. Het proces van het schutten van schepen in beide richtingen kan worden verdeeld in de volgende vier fasen:
 
-1.	De sluisdeur aan de zoute kant (Waddenzee) staat open; eerst varen de schepen uit en daarna varen andere schepen de sluis weer in;
-2.	De sluisdeuren zijn gesloten en het waterpeil wordt genivelleerd naar het peil van de zoete kant (IJsselmeer);
-3.	De sluisdeur aan de zoete kant (IJsselmeer) staat open; de schepen varen uit en daarna varen andere schepen de sluis weer in; in deze fase zal er een uitwisselingsstroming optreden die bijdraagt aan de zoutlast;
-4.	De sluisdeuren zijn gesloten en het waterpeil wordt genivelleerd naar het peil van de zoute kant (Waddenzee).
+1.  De sluisdeur aan de zoute kant (Waddenzee) staat open; eerst varen de schepen uit en daarna varen andere schepen de sluis weer in;
+2.  De sluisdeuren zijn gesloten en het waterpeil wordt genivelleerd naar het peil van de zoete kant (IJsselmeer);
+3.  De sluisdeur aan de zoete kant (IJsselmeer) staat open; de schepen varen uit en daarna varen andere schepen de sluis weer in; in deze fase zal er een uitwisselingsstroming optreden die bijdraagt aan de zoutlast;
+4.  De sluisdeuren zijn gesloten en het waterpeil wordt genivelleerd naar het peil van de zoute kant (Waddenzee).
 
-Het meeste zouttransport vindt plaats in fase 3 tijdens de kolkuitwisseling. Figuur \@ref(fig:zouttransportsluizen) toont het uittreden van de zouttong als de sluisdeuren aan de zoete zijde openstaan. De kolk vult zich in deze fase met zoeter water. Er is een transport van zout zonder een netto transport van water. De kolkuitwisseling is veruit het meest dominante proces vanwege het grote volume van de kolk in vergelijking met de schutschijf. Bij Den Oever ligt één scheepvaartsluis en bij Kornwerderzand liggen een grote en een kleine scheepvaartsluis. Behalve de grootte van de kolk is de zoutlast via de scheepvaartsluizen afhankelijk van de schutoperatie en de sterk variabele chlorideconcentratie in de westelijke Waddenzee ter plaatse van de buitendeuren. 
+Het meeste zouttransport vindt plaats in fase 3 tijdens de kolkuitwisseling. Figuur \@ref(fig:zouttransportsluizen) toont het uittreden van de zouttong als de sluisdeuren aan de zoete zijde openstaan. De kolk vult zich in deze fase met zoeter water. Er is een transport van zout zonder een netto transport van water. De kolkuitwisseling is veruit het meest dominante proces vanwege het grote volume van de kolk in vergelijking met de schutschijf. Bij Den Oever ligt één scheepvaartsluis en bij Kornwerderzand liggen een grote en een kleine scheepvaartsluis. Behalve de grootte van de kolk is de zoutlast via de scheepvaartsluizen afhankelijk van de schutoperatie en de sterk variabele chlorideconcentratie in de westelijke Waddenzee ter plaatse van de buitendeuren.
 
 Aan de IJsselmeerzijde verzamelt dit zwaardere zoute water zich in eerste instantie voornamelijk in de vaargeulen van de schutsluizen. Vanwege de bodemligging stroomt relatief weinig zout vanuit het schutcomplex naar de erosiekuil ter hoogte van de spuisluizen. Hierdoor is het lastig om zout dat via de schutsluizen het IJsselmeer binnenkomt, direct via de spuisluizen af te voeren. Binnen het Vis- en Verziltingsproject Den Oever, dat in 2026 is opgestart door HKV, wordt momenteel onderzocht of de aanleg van een retourgeul kan bijdragen aan een efficiëntere zoutafvoer. Via deze retourgeul zou een groot deel van het zout vanuit de schutsluizen naar de erosiekuil kunnen worden geleid, waarna het met een gerichte spui- en/of pompstrategie kan worden afgevoerd naar de Waddenzee.
 
-
-```{r zouttransportsluizen, echo=FALSE, out.width="60%", fig.cap="Verschillende stadia verplaatsing zouttong; sluisdeur open aan de binnenkant, de IJsselmeerzijde. Bron: Deltares (2012);
-Stadium a: zouttong van brak kolkwater beweegt naar de binnenkant terwijl zoetwater uit de binnenkant de kolk in stroomt, 
-Stadium b: de voorraad brak kolkwater raakt op waarmee de aandrijving van de zouttong verdwijnt, Stadium c: bij tijdig sluiten van de sluisdeuren zakt het restant zouttong (niet getekend) uit en vormt een zoutere laag op de kolkvloer. De kolk is nu zoeter dan voor het openen van de sluisdeuren.
-"}
+```{r zouttransportsluizen, echo=FALSE, out.width="60%", fig.cap="Verschillende stadia verplaatsing zouttong; sluisdeur open aan de binnenkant, de IJsselmeerzijde. Bron: Deltares (2012); Stadium a: zouttong van brak kolkwater beweegt naar de binnenkant terwijl zoetwater uit de binnenkant de kolk in stroomt,  Stadium b: de voorraad brak kolkwater raakt op waarmee de aandrijving van de zouttong verdwijnt, Stadium c: bij tijdig sluiten van de sluisdeuren zakt het restant zouttong (niet getekend) uit en vormt een zoutere laag op de kolkvloer. De kolk is nu zoeter dan voor het openen van de sluisdeuren."}
 knitr::include_graphics("images/zouttransportsluizen.png")
 ```
 
-
 <u>**Spuisluizen:**</u>
 
-Via de spuisluizen komt zout water op het IJsselmeer door lekkages bij de afdichtingen van de deuren. Het lekdebiet varieert met de waterstand op de Waddenzee (afhankelijk van getij en windeffecten). Daarnaast wordt het lekdebiet beïnvloed door de sluitconfiguratie: één gesloten spuideur of beide spuideuren gesloten (dubbeldicht). De zoutvracht varieert met het lekdebiet en de chlorideconcentratie aan de Waddenzeezijde. Die concentratie is afhankelijk van windeffecten en stromingspatronen op de Waddenzee, en de concentratie is hoger naarmate langer niet is gespuid. Een belangrijke maatregel om de zoutlast via de lekkages te beperken is het plaatsen en onderhouden van slabben en onderafdichtingen op de spuideuren. Daarnaast kan ook zout water op het IJsselmeer komen door de maatregel visvriendelijk spuibeheer. 
+Via de spuisluizen komt zout water op het IJsselmeer door lekkages bij de afdichtingen van de deuren. Het lekdebiet varieert met de waterstand op de Waddenzee (afhankelijk van getij en windeffecten). Daarnaast wordt het lekdebiet beïnvloed door de sluitconfiguratie: één gesloten spuideur of beide spuideuren gesloten (dubbeldicht). De zoutvracht varieert met het lekdebiet en de chlorideconcentratie aan de Waddenzeezijde. Die concentratie is afhankelijk van windeffecten en stromingspatronen op de Waddenzee, en de concentratie is hoger naarmate langer niet is gespuid. Een belangrijke maatregel om de zoutlast via de lekkages te beperken is het plaatsen en onderhouden van slabben en onderafdichtingen op de spuideuren. Daarnaast kan ook zout water op het IJsselmeer komen door de maatregel visvriendelijk spuibeheer.
 
-Het binnenkomende zout ten gevolge van lekkage wordt in eerste instantie geborgen in de erosiekuil die bij Kornwerderzand tot -13 m NAP diep is en bij Den Oever -9,5 m NAP. De kuil vult niet als een lege bak, maar telkens verdringt zwaarder binnenkomend water het minder zoute water. Dat minder zoute water wordt omhoog gedrukt en stroomt uiteindelijk over de rand. Deze diepe delen fungeren als een tijdelijke zoutvang waar het zoute water zich ophoopt. Daarbij ontstaat een sterke gelaagdheid tussen het zoute water in de diepe delen en het zoete(re) water boven de drempel (-4 tot -4,5 m NAP). Zolang voldoende kan worden gespuid, ontstaat een dynamisch evenwicht tussen de zoutaanvoer via de sluizen en de zoutafvoer naar de Waddenzee en blijft de verzilting beperkt tot de erosiekuilen en de vaargeulen nabij de Afsluitdijk. Op basis van verschillende onderzoeken heeft Rijkswaterstaat bepaald dat er bij Den Oever 12,5 miljoen m<sup>3 nodig is om de erosiekuil leeg te spoelen (Rijkswaterstaat, 2021b) en bij Kornwerderzand 10 tot 15 miljoen m<sup>3 (Rijkswaterstaat, 2020a). Deze getallen worden ook geverifieerd binnen het onderzoek naar spuiadviezen (Deltares, 2026b). 
+Het binnenkomende zout ten gevolge van lekkage wordt in eerste instantie geborgen in de erosiekuil die bij Kornwerderzand tot -13 m NAP diep is en bij Den Oever -9,5 m NAP. De kuil vult niet als een lege bak, maar telkens verdringt zwaarder binnenkomend water het minder zoute water. Dat minder zoute water wordt omhoog gedrukt en stroomt uiteindelijk over de rand. Deze diepe delen fungeren als een tijdelijke zoutvang waar het zoute water zich ophoopt. Daarbij ontstaat een sterke gelaagdheid tussen het zoute water in de diepe delen en het zoete(re) water boven de drempel (-4 tot -4,5 m NAP). Zolang voldoende kan worden gespuid, ontstaat een dynamisch evenwicht tussen de zoutaanvoer via de sluizen en de zoutafvoer naar de Waddenzee en blijft de verzilting beperkt tot de erosiekuilen en de vaargeulen nabij de Afsluitdijk. Op basis van verschillende onderzoeken heeft Rijkswaterstaat bepaald dat er bij Den Oever 12,5 miljoen m^3^ nodig is om de erosiekuil leeg te spoelen (Rijkswaterstaat, 2021b) en bij Kornwerderzand 10 tot 15 miljoen m^3^ (Rijkswaterstaat, 2020a). Deze getallen worden ook geverifieerd binnen het onderzoek naar spuiadviezen (Deltares, 2026b).
 
-Als enige tijd slechts beperkt wordt gespuid, bijvoorbeeld in periodes van watertekort, ontstaat het risico op zoutverspreiding naar de rest van het meer. De erosiekuilen vullen zich geleidelijk tot aan de rand met zout. De vultijd van erosiekuil hangt af van de chlorideconcentratie die je beschouwt. Als er vier dagen niet wordt gespuid is het chloridegehalte op de drempelhoogte (-4,5 m NAP) ongeveer 2000 mg/L en na vijf dagen ongeveer 3000 mg/L (Rijkswaterstaat, 2020b). 
+Als enige tijd slechts beperkt wordt gespuid, bijvoorbeeld in periodes van watertekort, ontstaat het risico op zoutverspreiding naar de rest van het meer. De erosiekuilen vullen zich geleidelijk tot aan de rand met zout. De vultijd van erosiekuil hangt af van de chlorideconcentratie die je beschouwt. Als er vier dagen niet wordt gespuid is het chloridegehalte op de drempelhoogte (-4,5 m NAP) ongeveer 2000 mg/L en na vijf dagen ongeveer 3000 mg/L (Rijkswaterstaat, 2020b).
 
 Zout dat zich rond of boven de rand bevindt veroorzaakt een dunne dichtheidsstroming (zouttong van ongeveer 1 m dikte) over de drempel richting het meer. Bij Kornwerderzand gaat een deel van dit zout richting de Geul van de Middelgronden (direct ten zuidwesten van de erosiekuil). Bij Den Oever is de diepe ‘kleine erosiekuil’ verbonden met de ‘grote erosiekuil’ waar ook nog veel zout geborgen kan worden alvorens het de vaargeul van Den Oever bereikt. In deze diepe delen hoopt het zout zich vervolgens verder op. Als het zoute water ver genoeg het meer indringt via de diepere delen, treedt onder invloed van onder andere wind vervolgens menging op van het dieper gelegen zoute water met het hoger gelegen zoete(re) water en (horizontale) verspreiding in de rest van het meer. Dit leidt tot verhoogde chloridegehaltes in het meer, wat een direct risico vormt voor bijvoorbeeld de drinkwaterinname bij Andijk. In deze situatie is de verdere verspreiding van zout water in het meer niet meer effectief te bestrijden, en kan alleen ontzilting plaatsvinden door het meer te verversen met zoet water. Dit is een traag proces dat in 2018-2019 ongeveer drie maanden heeft geduurd.
 
-
 <u>**Vismigratie en verzilting:**</u>
 
-Maatregelen ten behoeve van de vismigratie zorgen voor een instroom van zout water naar het IJsselmeer of hebben zoet water nodig. De opgave is deze zoutlast dan ook weer af te voeren voordat het op de rest van het meer kan komen. 
+Maatregelen ten behoeve van de vismigratie zorgen voor een instroom van zout water naar het IJsselmeer of hebben zoet water nodig. De opgave is deze zoutlast dan ook weer af te voeren voordat het op de rest van het meer kan komen.
 
-•	Spuien met vis (de meest toegepaste maatregel): als uitsluitend op visstand wordt gespuid, bijvoorbeeld in de zomer, kost dat wat zoet water. De stroomsnelheden zijn dan te laag om verzilting tegen te gaan;
-•	Visvriendelijk spuisluisbeheer: hierbij komt zout water het IJsselmeer in. De jaargemiddelde zoutvracht is 25-75 kg/s etmaalgemiddeld (Rijkswaterstaat, 2021a);
-•	Visvriendelijk schutten (zelden ingezet): De jaargemiddelde zoutvracht bedraagt 10-20 kg/s etmaalgemiddeld (Rijkswaterstaat, 2021a); 
-•	Vismigratierivier: het ontwerp is erop gericht te voorkomen dat zout water het IJsselmeer instroomt.
+- Spuien met vis (de meest toegepaste maatregel): als uitsluitend op visstand wordt gespuid, bijvoorbeeld in de zomer, kost dat wat zoet water. De stroomsnelheden zijn dan te laag om verzilting tegen te gaan;
 
+- Visvriendelijk spuisluisbeheer: hierbij komt zout water het IJsselmeer in. De jaargemiddelde zoutvracht is 25-75 kg/s etmaalgemiddeld (Rijkswaterstaat, 2021a);
+
+- Visvriendelijk schutten (zelden ingezet): De jaargemiddelde zoutvracht bedraagt 10-20 kg/s etmaalgemiddeld (Rijkswaterstaat, 2021a);
+
+- Vismigratierivier: het ontwerp is erop gericht te voorkomen dat zout water het IJsselmeer instroomt.
 
 ## Bedreigingen en risico's
+
 Klimaatverandering kan het verziltingsrisico in het IJsselmeer vergroten. Ze beïnvloedt zowel de beschikbaarheid van zoet water in het hoofdwatersysteem als de vraag ernaar. Bij lagere IJsselafvoeren stijgt de achtergrondconcentratie van chloride en is er minder zoet water beschikbaar om het meer door te spoelen. Tegelijkertijd neemt de zoetwatervraag toe door economische ontwikkelingen, maatregelen om bodemdaling te remmen en de gevolgen van klimaatverandering. Ook zeespiegelstijging, die mogelijk sneller verloopt dan verwacht, kan de zoutlast vergroten en de spuicapaciteit beperken. Bij de huidige meerpeilen wordt het dan moeilijker om water naar de Waddenzee te spuien. Het Deltaprogramma Zoetwater werkt uit wat deze ontwikkelingen betekenen voor de landelijke waterverdeling en de zoetwatervoorziening vanuit het hoofdwatersysteem.
 
 Voor Kornwerderzand waren een vergroting van de scheepvaartsluis en een verdieping van de vaargeul voorzien. Deze vergroting van de scheepvaartsluis en verdieping van de vaargeul vergroten het risico op verzilting. Een grotere kolk bevat meer zout water en leidt tot een grotere zoutindringing tijdens het schutten. Een diepere vaargeul kan de verspreiding van het relatief zware zoute water langs de bodem richting het IJsselmeer bevorderen. In het najaar van 2026 is het project echter voor langere tijd uitgesteld.
 
 ## Maatregelen en handelingsperspectieven
+
 <u>**Spuistrategie: peilbeheer en verziltingsbestrijding:**</u>
 
-Een groot deel van het jaar voeren de spuisluizen in de Afsluitdijk water af van het IJsselmeer naar de Waddenzee voor peilhandhaving. Daarmee wordt ook zoutverspreiding vanaf de Afsluitdijk naar de rest van het IJsselmeer tegengegaan. Door experimenten uitgevoerd in 2019 en gegevens van de zomer van 2018 blijkt dat spuien zeer effectief is om de erosiekuilen bij Den Oever en Kornwerderzand te verzoeten. Voor de Middelgronden beschrijft Rijkswaterstaat (2020a) dat spuien bij voldoende stroomsnelheid kan bijdragen aan de zoutafvoer. Hiervoor moet wind het diepere zoute water eerst mengen met de bovenlaag, zodat een deel van het zout met spuien kan worden afgevoerd. 
+Een groot deel van het jaar voeren de spuisluizen in de Afsluitdijk water af van het IJsselmeer naar de Waddenzee voor peilhandhaving. Daarmee wordt ook zoutverspreiding vanaf de Afsluitdijk naar de rest van het IJsselmeer tegengegaan. Door experimenten uitgevoerd in 2019 en gegevens van de zomer van 2018 blijkt dat spuien zeer effectief is om de erosiekuilen bij Den Oever en Kornwerderzand te verzoeten. Voor de Middelgronden beschrijft Rijkswaterstaat (2020a) dat spuien bij voldoende stroomsnelheid kan bijdragen aan de zoutafvoer. Hiervoor moet wind het diepere zoute water eerst mengen met de bovenlaag, zodat een deel van het zout met spuien kan worden afgevoerd.
 
-Spuien gaat verzilting effectief tegen, maar vraagt veel zoet water. Bij Kornwerderzand bedraagt het spuivolume in periodes van droogte gemiddeld 10 tot 15 miljoen m<sup>3, wat overeenkomt met een peildaling van bijna 14 mm. Het spuivolume is daar 75 keer zo groot als het volume van de erosiekuil. Dij Den Oever is de ververhouding zelfs 1 op 150 (Rijkswaterstaat, 2020a). Om het zoetwatergebruik te beperken, vraagt de spuistrategie om een afweging tussen spuidebiet en spuifrequentie. Een hoger debiet zorgt voor hogere stroomsnelheden en voert meer zout water uit de diepere delen af. Regelmatig spuien helpt voorkomen dat de kuil overloopt. Bij een kleiner spuivolume wordt alleen de bovenste zoute laag afgevoerd. Zout water uit de diepste delen van de erosiekuil onttrekken kost relatief veel spoeldebiet. Recent onderzoek (Deltares, 2026a) laat aan de hand van modelresultaten zien dat vaker met kleine spuivolumes spuien mogelijk effectiever is om de zoutflux richting het meer te beperken dan minder vaak spuien met grote volumes. 
+Spuien gaat verzilting effectief tegen, maar vraagt veel zoet water. Bij Kornwerderzand bedraagt het spuivolume in periodes van droogte gemiddeld 10 tot 15 miljoen m^3^, wat overeenkomt met een peildaling van bijna 14 mm. Het spuivolume is daar 75 keer zo groot als het volume van de erosiekuil. Dij Den Oever is de ververhouding zelfs 1 op 150 (Rijkswaterstaat, 2020a). Om het zoetwatergebruik te beperken, vraagt de spuistrategie om een afweging tussen spuidebiet en spuifrequentie. Een hoger debiet zorgt voor hogere stroomsnelheden en voert meer zout water uit de diepere delen af. Regelmatig spuien helpt voorkomen dat de kuil overloopt. Bij een kleiner spuivolume wordt alleen de bovenste zoute laag afgevoerd. Zout water uit de diepste delen van de erosiekuil onttrekken kost relatief veel spoeldebiet. Recent onderzoek (Deltares, 2026a) laat aan de hand van modelresultaten zien dat vaker met kleine spuivolumes spuien mogelijk effectiever is om de zoutflux richting het meer te beperken dan minder vaak spuien met grote volumes.
 
-De spuistrategie voor de zomer heeft twee doelen: voldoende zoet water beschikbaar houden en verzilting beperken. Door het meerpeil tijdig te verhogen, kan de zoetwatervoorraad langere perioden van watertekort overbruggen. Tegelijkertijd blijft spuien, ook bij watertekort, de effectiefste manier om te voorkomen dat zout water zich vanuit de erosiekuilen over de rest van het IJsselmeer verspreidt. Tijdens de droogte van 2018 bleven de spuideuren echter lange tijd dicht en werd er in die periode niet gespuid. Sinds 2018 wordt een spuistrategie gehanteerd. In het huidige spuiadvies voor verziltingsbestrijding (Rijkswaterstaat, 2021d) wordt onder reguliere zomeromstandigheden aanbevolen om bij zowel Den Oever als Kornwerderzand minimaal één keer per vijf dagen 15 miljoen m<sup>3 water te spuien. Tijdens perioden van watertekort wordt deze frequentie verlaagd naar één keer per acht dagen, om de zoetwatervoorraad zoveel mogelijk te behouden. Daarnaast wordt geadviseerd om extra te spuien wanneer er een verhoogd risico op zoutverspreiding bestaat, bijvoorbeeld voorafgaand aan krachtige wind of bij hoge chlorideconcentraties in de erosiekuilen. Hiermee wordt beoogd de verspreiding van zout naar de rest van het IJsselmeer te beperken, terwijl tegelijkertijd de watervraag voor verziltingsbestrijding zoveel mogelijk wordt beperkt.
-
+De spuistrategie voor de zomer heeft twee doelen: voldoende zoet water beschikbaar houden en verzilting beperken. Door het meerpeil tijdig te verhogen, kan de zoetwatervoorraad langere perioden van watertekort overbruggen. Tegelijkertijd blijft spuien, ook bij watertekort, de effectiefste manier om te voorkomen dat zout water zich vanuit de erosiekuilen over de rest van het IJsselmeer verspreidt. Tijdens de droogte van 2018 bleven de spuideuren echter lange tijd dicht en werd er in die periode niet gespuid. Sinds 2018 wordt een spuistrategie gehanteerd. In het huidige spuiadvies voor verziltingsbestrijding (Rijkswaterstaat, 2021d) wordt onder reguliere zomeromstandigheden aanbevolen om bij zowel Den Oever als Kornwerderzand minimaal één keer per vijf dagen 15 miljoen m^3^ water te spuien. Tijdens perioden van watertekort wordt deze frequentie verlaagd naar één keer per acht dagen, om de zoetwatervoorraad zoveel mogelijk te behouden. Daarnaast wordt geadviseerd om extra te spuien wanneer er een verhoogd risico op zoutverspreiding bestaat, bijvoorbeeld voorafgaand aan krachtige wind of bij hoge chlorideconcentraties in de erosiekuilen. Hiermee wordt beoogd de verspreiding van zout naar de rest van het IJsselmeer te beperken, terwijl tegelijkertijd de watervraag voor verziltingsbestrijding zoveel mogelijk wordt beperkt.
 
 <u>**Zoutwaterafvoer (ZWA):**</u>
 
-De ZWA voert zout water uit de ontgrondingskuilen achter de spuisluizen af, maar heeft onvoldoende capaciteit om spuien te vervangen. Het doel van de ZWA is het visvriendelijk spuibeheer mogelijk te maken, waarbij een zoutlast op het IJsselmeer mag komen die met de hevels kan worden afgevoerd. De hevels zijn ontworpen voor een getijgemiddeld debiet van circa 0,3 tot 0,5 m<sup>3</sup>/s (Rijkswaterstaat, 2020a). De afvoer vindt bij laagwater onder vrij verval plaats, zolang het waterpeil in het IJsselmeer hoger is dan in de Waddenzee. In de praktijk is dat ongeveer vier uur per getij.
+De ZWA voert zout water uit de ontgrondingskuilen achter de spuisluizen af, maar heeft onvoldoende capaciteit om spuien te vervangen. Het doel van de ZWA is het visvriendelijk spuibeheer mogelijk te maken, waarbij een zoutlast op het IJsselmeer mag komen die met de hevels kan worden afgevoerd. De hevels zijn ontworpen voor een getijgemiddeld debiet van circa 0,3 tot 0,5 m^3^/s (Rijkswaterstaat, 2020a). De afvoer vindt bij laagwater onder vrij verval plaats, zolang het waterpeil in het IJsselmeer hoger is dan in de Waddenzee. In de praktijk is dat ongeveer vier uur per getij.
 
 Rijkswaterstaat onderzocht de werking van de ZWA met proeven bij Den Oever (augustus 2017) en Kornwerderzand (juni 2018). De spronglaag bleef tijdens de proeven lange tijd op dezelfde diepte, waardoor de effectiviteit moeilijk vast te stellen was. De ZWA leek minder water af te voeren dan verwacht. Een waarschijnlijke verklaring is dat er meer zout water uit het spuicomplex lekte dan aangenomen. Daardoor bleven de kuilen zich sneller vullen dan verwacht en werd het effect van de hevels mogelijk tenietgedaan (Rijkswaterstaat, 2018b).
 
-Tijdens de droogte van 2018 zijn pompen op de ZWA geplaatst om ook bij hoogwater zout water te kunnen afvoeren. Volgens de pompregistraties kon elke hevel daardoor continu 0,6 m<sup>3</sup>/s afvoeren (Rijkswaterstaat, 2020a).
-
+Tijdens de droogte van 2018 zijn pompen op de ZWA geplaatst om ook bij hoogwater zout water te kunnen afvoeren. Volgens de pompregistraties kon elke hevel daardoor continu 0,6 m^3^/s afvoeren (Rijkswaterstaat, 2020a).
 
 <u>**Schutsluizen:**</u>
 
-Het aanpassen van het schutregime behoort in extreme situaties tot de afwegingen om de zoutlast op het IJsselmeer te beperken. Deze zoutlast kan verminderd worden door kortere deur-opentijden, het beperken van het aantal schutbewegingen per dag en het aantal schepen in de kolk vermeerderen. De haalbaarheid van een aangepast schutregime vraagt afstemming met de sluisbediening en een afweging van de gevolgen voor de scheepvaart. 
+Het aanpassen van het schutregime behoort in extreme situaties tot de afwegingen om de zoutlast op het IJsselmeer te beperken. Deze zoutlast kan verminderd worden door kortere deur-opentijden, het beperken van het aantal schutbewegingen per dag en het aantal schepen in de kolk vermeerderen. De haalbaarheid van een aangepast schutregime vraagt afstemming met de sluisbediening en een afweging van de gevolgen voor de scheepvaart.
 
-Niet alleen het aantal schuttingen per dag telt: vooral de tijd dat de sluisdeuren openstaan bij het uit- en invaren bepaalt hoeveel zout water het IJsselmeer bereikt (Deltares, 2019). Deze deur-opentijden moeten daarom zoveel mogelijk beperkt worden. Schepen opsparen (clusteren) kan het aantal schuttingen verminderen, maar het voordeel kan verloren gaan als de deuren tijdens het wachten openblijven. Bij weinig aanbod is een optie om de deuren aan de IJsselmeerzijde na het uitvaren te sluiten en pas weer te openen wanneer de volgende groep vanuit de voorhaven kan invaren. Dat kan op vaste tijden of na een vooraf afgesproken maximale extra wachttijd. Schuttingen met beroepsvaart brengen relatief weinig zoutindringing met zich mee door de korte deur-opentijden die daarbij kunnen worden gerealiseerd (Deltares, 2019). 
+Niet alleen het aantal schuttingen per dag telt: vooral de tijd dat de sluisdeuren openstaan bij het uit- en invaren bepaalt hoeveel zout water het IJsselmeer bereikt (Deltares, 2019). Deze deur-opentijden moeten daarom zoveel mogelijk beperkt worden. Schepen opsparen (clusteren) kan het aantal schuttingen verminderen, maar het voordeel kan verloren gaan als de deuren tijdens het wachten openblijven. Bij weinig aanbod is een optie om de deuren aan de IJsselmeerzijde na het uitvaren te sluiten en pas weer te openen wanneer de volgende groep vanuit de voorhaven kan invaren. Dat kan op vaste tijden of na een vooraf afgesproken maximale extra wachttijd. Schuttingen met beroepsvaart brengen relatief weinig zoutindringing met zich mee door de korte deur-opentijden die daarbij kunnen worden gerealiseerd (Deltares, 2019).
 
 Andere maatregelen bij schutsluizen om zoutindringing te beperken zijn het doorspoelen van de schutkolk, het afdichten van schutdeuren om lekkage tegen te gaan en het gebruik van bellenschermen. In de zomer van 2018 zijn bellenschermen gebruikt bij Den Oever en getest bij Kornwerderzand. Bij Kornwerderzand functioneerden ze volgens de sluisbediening slechts over een deel van de breedte van het sluishoofd. De in 2018 behaalde reductie is niet vastgesteld. Voor goed werkende schermen berekende Weiler (2019) een mogelijke afname van de chloridevracht door schutten van circa 60–80% bij de grote sluizen en 50–80% bij de kleine sluis. Dit zijn indicatieve uitkomsten onder de doorgerekende omstandigheden, geen gemeten effecten uit 2018. De effectiviteit is ook sterk afhankelijk van de sluisoperatie, het aantal schuttingen, de deur-open-tijd en de dimensionering van de bellenschermen.
-
 
 <u>**Visvriendelijk beheer:**</u>
 
@@ -250,25 +248,24 @@ Bij visvriendelijk beheer van de Afsluitdijk is de opgave om vispassage mogelijk
 
 Bij visvriendelijk spuisluisbeheer gaan de spuisluizen in de Afsluitdijk vlak vóór gelijk water kort open, wanneer de waterstanden aan weerszijden van de sluis bijna gelijk zijn. Daardoor kunnen vissen, ook tragere zwemmers, met een kleine hoeveelheid zout water vanuit de Waddenzee het IJsselmeer instromen. Sinds 2018 wordt visvriendelijk spuisluisbeheer alleen van 1 oktober tot 1 maart toegepast om het verziltingsrisico in het zomerhalfjaar te beperken. Ook buiten die periode hebben vooral tragere zwemmers baat bij passage. De vismigratiekalender (Figuur \@ref(fig:vismigratiekalender)) laat zien in welke perioden de verschillende vissoorten migreren. Voor de periode van 1 maart tot 1 oktober zijn voorwaarden beschreven waaronder visvriendelijk spuisluisbeheer kan worden overwogen. Het gaat om aandachtspunten voor de beheerafweging, niet om een vastgesteld zomerregime (Rijkswaterstaat, 2021c):
 
-•	De concentratie bij de bovenste sensor (−4,5 m NAP, nabij de kuilrand) mag niet hoger zijn dan de achtergrondconcentratie plus een kleine marge, samen 200 mg/l. Bij voorkeur is ook de concentratie bij de middelste sensor (−5,75 m NAP) laag. Dit om te voorkomen dat visvriendelijk spuisluisbeheer wordt toegepast als de erosiekuil al vol is door o.a. lekkages. Wanneer het meetpunt in de erosiekuil buiten gebruik is, wordt geadviseerd om geen visvriendelijk spuisluisbeheer toe te passen. 
-•	Het verwachte maximale spuidebiet moet meer dan 1500 m<sup>3</sup>/s bedragen. Dit debiet kan worden ingeschat op basis van het verwachte maximale waterstandsverschil en het aantal geopende kokers. Naar verwachting is dit debiet voldoende om de erosiekuil zoet te spoelen; in hoeverre ook de omgeving van de kuil wordt zoet gespoeld, is onzeker.
-•	Bij dreigend watertekort (opschaling RDO) of onstuimig weer met wind en golven (vanaf windkracht 4) wordt inzet afgeraden. Voor het zomerhalfjaar wordt nog onderzocht hoe visvriendelijk spuisluisbeheer kan worden gecombineerd met verziltingsbestrijding, aanvullend op de bestaande zoutwaterafvoer.
+- De concentratie bij de bovenste sensor (−4,5 m NAP, nabij de kuilrand) mag niet hoger zijn dan de achtergrondconcentratie plus een kleine marge, samen 200 mg/l. Bij voorkeur is ook de concentratie bij de middelste sensor (−5,75 m NAP) laag. Dit om te voorkomen dat visvriendelijk spuisluisbeheer wordt toegepast als de erosiekuil al vol is door o.a. lekkages. Wanneer het meetpunt in de erosiekuil buiten gebruik is, wordt geadviseerd om geen visvriendelijk spuisluisbeheer toe te passen.
 
-Bij visvriendelijk schutten gaan de deuren van de scheepvaartsluizen ’s nachts afwisselend open en komt er ook zout water het meer in. Welke combinatie van maatregelen die zoutlast het beste afvoert, wordt nog onderzocht. 
+- Het verwachte maximale spuidebiet moet meer dan 1500 m^3^/s bedragen. Dit debiet kan worden ingeschat op basis van het verwachte maximale waterstandsverschil en het aantal geopende kokers. Naar verwachting is dit debiet voldoende om de erosiekuil zoet te spoelen; in hoeverre ook de omgeving van de kuil wordt zoet gespoeld, is onzeker.
 
+- Bij dreigend watertekort (opschaling RDO) of onstuimig weer met wind en golven (vanaf windkracht 4) wordt inzet afgeraden. Voor het zomerhalfjaar wordt nog onderzocht hoe visvriendelijk spuisluisbeheer kan worden gecombineerd met verziltingsbestrijding, aanvullend op de bestaande zoutwaterafvoer.
+
+Bij visvriendelijk schutten gaan de deuren van de scheepvaartsluizen ’s nachts afwisselend open en komt er ook zout water het meer in. Welke combinatie van maatregelen die zoutlast het beste afvoert, wordt nog onderzocht.
 
 ```{r vismigratiekalender, echo=FALSE, out.width="60%", fig.cap="Vismigratiekalender, waarin duidelijk wordt in welke periodes welke vissoorten migreren. Bron: Rijkswaterstaat (2021c)."}
 knitr::include_graphics("images/vismigratiekalender.png")
 ```
 
-
 <u>**Waterverdeling Rijn:**</u>
 
-Bij een Rijnafvoer van 1.600 tot 2.600 m<sup>3</sup>/s bij Lobith sluit stuw Driel geleidelijk. Door de stuw eerder te sluiten, kan via de IJssel iets meer water naar het IJsselmeer stromen. Die extra aanvoer kan helpen het meerpeil te verhogen en zo een zoetwaterbuffer op te bouwen.
-
+Bij een Rijnafvoer van 1.600 tot 2.600 m^3^/s bij Lobith sluit stuw Driel geleidelijk. Door de stuw eerder te sluiten, kan via de IJssel iets meer water naar het IJsselmeer stromen. Die extra aanvoer kan helpen het meerpeil te verhogen en zo een zoetwaterbuffer op te bouwen.
 
 <u>**Meet- en monitoringsnetwerk:**</u>
 
 Indien het zoute water uit de erosiekuilen en vaargeulen zich verspreidt in het meer, is het handelingsperspectief beperkt. Verversing van het meer kost veel tijd. Naast bronmaatregelen blijft de meest effectieve maatregel tegen zoutverspreiding het voorkómen van verdere verspreiding uit de erosiekuilen en vaargeulen. Om het vollopen van de kuilen tijdig te signaleren is een meet- en monitoringsnetwerk in en nabij de kuilen ingericht. Zo worden de chlorideconcentraties op vier dieptes in de erosiekuilen gemonitord en wordt in de zomer periodiek aanvullende monitoring vanaf schepen uitgevoerd. Op die manier kan tijdig de afweging worden gemaakt om in te grijpen, voordat verdere verspreiding optreedt.
 
-Het meetnet is naar aanleiding van de droge zomer van 2018 uitgebreid, maar zal in de komende tijd nog verder worden aangepast en aangevuld. Hierbij wordt onder andere onderzocht hoe zout water het meest effectief vanuit de erosiekuilen achter de spuisluizen en verder in het meer kan worden afgevoerd. 
+Het meetnet is naar aanleiding van de droge zomer van 2018 uitgebreid, maar zal in de komende tijd nog verder worden aangepast en aangevuld. Hierbij wordt onder andere onderzocht hoe zout water het meest effectief vanuit de erosiekuilen achter de spuisluizen en verder in het meer kan worden afgevoerd.
