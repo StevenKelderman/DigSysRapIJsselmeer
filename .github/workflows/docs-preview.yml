@@ -26,19 +26,26 @@ jobs:
             libsecret-1-dev \
             libcurl4-openssl-dev \
             libssl-dev \
-            libxml2-dev
-      - name: Install system dependencies
-        run: sudo apt-get update && sudo apt-get install -y libuv1-dev
-      - name: Install system dependencies
-        run: sudo apt-get update && sudo apt-get install -y r-base-dev build-essential
-      - name: Install system dependencies2
-        run: sudo apt-get update && sudo apt-get install -y libcurl4-openssl-dev libudunits2-dev libgdal-dev libgeos-dev libproj-dev cmake libfreetype6-dev libfontconfig1-dev xclip
-      - name: install textshaping package
-        run: sudo apt install libharfbuzz-dev libfribidi-dev
-      - name: Install R dependencies from CRAN
-        run: Rscript -e 'install.packages(c("downlit", "cli", "R6", "fansi", "memoise", "rlang", "vctrs", "withr", "yaml", "renv", "Kendall"), repos = "https://cloud.r-project.org")'
-      - name: Install rmarkdown
-        run: Rscript -e 'install.packages("rmarkdown", repos = "https://cloud.r-project.org")'
+            libxml2-dev \
+            r-base-dev \
+            build-essential \
+            libudunits2-dev \
+            libgdal-dev \
+            libgeos-dev \
+            libproj-dev \
+            cmake \
+            libfreetype6-dev \
+            libfontconfig1-dev \
+            xclip \
+            libharfbuzz-dev \
+            libfribidi-dev
+      - name: Cache renv packages
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/R/renv
+          key: renv-${{ runner.os }}-${{ runner.arch }}-R-4.5.2-${{ hashFiles('renv.lock') }}
+          restore-keys: |
+            renv-${{ runner.os }}-${{ runner.arch }}-R-4.5.2-
       - name: Render Book
         run: Rscript -e 'renv::restore(); bookdown::render_book("index.Rmd")'
         working-directory: ./
