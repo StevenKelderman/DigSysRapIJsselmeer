@@ -94,11 +94,11 @@ knitr::include_graphics("images/Qijssel-2018.png")
 
 Het onderstaande overzicht bundelt het peilbeheer, de zoutbestrijding en de droogtecoördinatie zoals beschreven in de maandtoelichtingen en de verslagen van RDO Noord.
 
-- **29 juni** Er werd vanwege de droogte gestuurd op -0,17 m NAP in plaats van -0,20 cm NAP voor IJsselmeer een Markermeer.
+- **29 juni:** Er werd vanwege de droogte gestuurd op -0,17 m NAP in plaats van -0,20 cm NAP voor IJsselmeer een Markermeer.
 
-- **1 juli t/m 21** augustus Het spuien bij de Afsluitdijk werd stilgelegd, ook via de visintrek-stand, om water vast te houden. Op 21 augustus werd het spuien hervat.
+- **1 juli t/m 21:** augustus Het spuien bij de Afsluitdijk werd stilgelegd, ook via de visintrek-stand, om water vast te houden. Op 21 augustus werd het spuien hervat.
 
-- **27 juli t/m 17** augustus Markermeerwater werd via de Zuidersluis, Hoge Vaart en gemaal Lovink naar de Veluwerandmeren geleid om het dalende peil daar tegen te gaan (zie Figuur \@ref(fig:route-vrm)).
+- **27 juli t/m 17:** augustus Markermeerwater werd via de Zuidersluis, Hoge Vaart en gemaal Lovink naar de Veluwerandmeren geleid om het dalende peil daar tegen te gaan (zie Figuur \@ref(fig:route-vrm)).
 
   Na de neerslag van 8 augustus steeg het peil van de Veluwerandmeren. Op 16 augustus was het streefpeil bereikt en vanaf 17 augustus werd doorvoer gestopt. Er is in totaal bijna 29 miljoen m³ verpompt.
 
@@ -106,15 +106,15 @@ Het onderstaande overzicht bundelt het peilbeheer, de zoutbestrijding en de droo
 knitr::include_graphics("images/route-vrm.png")
 ```
 
-- **Vanaf 19 juli** Regionaal Droogte Overleg (RDO) Noord kwam wekelijks bijeen, omdat de watervraag en de verdamping groter was dan de aanvoer naar de meren.
+- **Vanaf 19 juli:** Regionaal Droogte Overleg (RDO) Noord kwam wekelijks bijeen, omdat de watervraag en de verdamping groter was dan de aanvoer naar de meren.
 
-- **Vanaf 21 augustus** Na de neerslag eerder in augustus kon er weer naar de Waddenzee worden gespuid bij Kornwerderzand en Den Oever (zie Figuur \@ref(fig:spuien2018)). Doorspoeling kreeg voorrang om het verhoogde chloridegehalte terug te dringen.
+- **Vanaf 21 augustus:** Na de neerslag eerder in augustus kon er weer naar de Waddenzee worden gespuid bij Kornwerderzand en Den Oever (zie Figuur \@ref(fig:spuien2018)). Doorspoeling kreeg voorrang om het verhoogde chloridegehalte terug te dringen.
 
 ```{r spuien2018, out.width='70%', echo=FALSE, fig.cap="Waterbalans van het IJsselmeer voor augustus 2018. Elke kolom in de waterbalans is één dag. Dit is een snapshot uit de interactieve figuur in paragraaf 2.1."}
 knitr::include_graphics("images/spuien2018.png")
 ```
 
-- **23 augustus** In het noordelijke deel van het IJsselmeer waren plaatselijk verhoogde zoutgehalten. Vooral langs de Friese kust werden waarden van 200 tot 300 mg/l gemeten. Zoutpluimen trokken door het meer en veroorzaakten lokaal kortdurende pieken. Het vermoeden was dat de diepe putten met zout water waren gevuld en dat de wind bijdroeg aan de opmenging en verspreiding van het zoute water. RWS had naast het spuien een aantal andere maatregelen genomen:
+- **23 augustus:** In het noordelijke deel van het IJsselmeer waren plaatselijk verhoogde zoutgehalten. Vooral langs de Friese kust werden waarden van 200 tot 300 mg/l gemeten. Zoutpluimen trokken door het meer en veroorzaakten lokaal kortdurende pieken. Het vermoeden was dat de diepe putten met zout water waren gevuld en dat de wind bijdroeg aan de opmenging en verspreiding van het zoute water. RWS had naast het spuien een aantal andere maatregelen genomen:
 
   - Plaatsen van pompen op bestaande zoutwaterafvoer (ZWA) bij Kornwerderzand en Den Oever;
 
@@ -124,17 +124,17 @@ knitr::include_graphics("images/spuien2018.png")
 
   - Informeren van alle betrokken partijen.
 
-- **30 augustus** RDO Noord wilde het Markermeerpeil zo hoog mogelijk houden, ruimte geven om het IJsselmeerpeil tot NAP −0,25 m te laten zakken en de dagelijkse zoutmetingen voortzetten.
+- **30 augustus:** RDO Noord wilde het Markermeerpeil zo hoog mogelijk houden, ruimte geven om het IJsselmeerpeil tot NAP −0,25 m te laten zakken en de dagelijkse zoutmetingen voortzetten.
 
-- **1e helft september** Doorspoeling was in deze periode een belangrijke maatregel tegen zoutindringing in het IJsselmeer. Met spuien werd beoogd het zoutgehalte bij het drinkwaterinnamepunt in Andijk (zie Figuur \@ref(fig:andijk)) zo laag mogelijk te houden. De streefpeilen werden licht aangepast om zo effectief en geleidelijk mogelijk te kunnen spuien. Ook zijn veel extra metingen uitgevoerd om de ruimtelijke verdeling van het zout in het IJsselmeer te monitoren.
+- **1e helft september:** Doorspoeling was in deze periode een belangrijke maatregel tegen zoutindringing in het IJsselmeer. Met spuien werd beoogd het zoutgehalte bij het drinkwaterinnamepunt in Andijk (zie Figuur \@ref(fig:andijk)) zo laag mogelijk te houden. De streefpeilen werden licht aangepast om zo effectief en geleidelijk mogelijk te kunnen spuien. Ook zijn veel extra metingen uitgevoerd om de ruimtelijke verdeling van het zout in het IJsselmeer te monitoren.
 
 ```{r andijk,out.width='50%', echo=FALSE, fig.cap="Overzichtskaart IJsselmeergebied met Andijk aangegeven. Bron: OpenStreetMap."}
 knitr::include_graphics("images/andijk.png")
 ```
 
-- **2e helft september** RDO Noord wilde bij Den Oever en Kornwerderzand zoveel mogelijk spuien om chloride af te voeren. Het IJsselmeerpeil mocht tot eind september dalen tot NAP −0,30 m. Het Markermeerpeil bleef zo hoog mogelijk, met NAP −0,25 m als streefminimum. Binnen die grens mocht water naar het IJsselmeer worden afgelaten. De schutbeperkingen bleven gelden bij de Afsluitdijk, bij IJmuiden en bij Waterschap Vechtstromen (daar vanwege lage waterstanden). RDO Noord besloot LCW en PWN te waarschuwen dat het chloridegehalte bij Andijk naar verwachting in de daaropvolgende weken boven 150 mg/l zou uitkomen. Ook vroeg RDO Noord de LCW om via de Irenesluizen water in te laten om de zouttong richting Diemen tegen te gaan. Schepen haalden tevens zoet water uit delen van het IJsselmeer met een lager zoutgehalte.
+- **2e helft september:** RDO Noord wilde bij Den Oever en Kornwerderzand zoveel mogelijk spuien om chloride af te voeren. Het IJsselmeerpeil mocht tot eind september dalen tot NAP −0,30 m. Het Markermeerpeil bleef zo hoog mogelijk, met NAP −0,25 m als streefminimum. Binnen die grens mocht water naar het IJsselmeer worden afgelaten. De schutbeperkingen bleven gelden bij de Afsluitdijk, bij IJmuiden en bij Waterschap Vechtstromen (daar vanwege lage waterstanden). RDO Noord besloot LCW en PWN te waarschuwen dat het chloridegehalte bij Andijk naar verwachting in de daaropvolgende weken boven 150 mg/l zou uitkomen. Ook vroeg RDO Noord de LCW om via de Irenesluizen water in te laten om de zouttong richting Diemen tegen te gaan. Schepen haalden tevens zoet water uit delen van het IJsselmeer met een lager zoutgehalte.
 
-- **Oktober** Na inspecties aan de spuisluizen kondigde het septemberverslag spoedherstel aan om zoutlekken te beperken. De uitvoering staat niet in het RDO-document beschreven.
+- **Oktober:** Na inspecties aan de spuisluizen kondigde het septemberverslag spoedherstel aan om zoutlekken te beperken. De uitvoering staat niet in het RDO-document beschreven.
 
 ### Zomer 2022
 
@@ -146,23 +146,23 @@ knitr::include_graphics("images/Qijssel-2022.png")
 
 Het onderstaande overzicht bundelt het peilbeheer, de zoutbestrijding en de droogtecoördinatie zoals beschreven in de maandtoelichtingen en de verslagen van RDO Noord 2022.
 
-- **1 juli t/m eind augustus** Bij de Afsluitdijk werd alleen gespuid om zoutindringing tegen te gaan en werd het water zoveel mogelijk vastgehouden. Het spuien ging ten koste van het meerpeil. Hierdoor zijn de meerpeilen van het IJsselmeer en Markermeer lager uitgekomen, dan wanneer er niet tegen zoutindringing was gespuid (zoals in 2018). De beschikbaarheid van de spuisluizen in de Afsluitdijk was de gehele droogteperiode 60% i.v.m. werkzaamheden project Afsluitdijk.
+- **1 juli t/m eind augustus:** Bij de Afsluitdijk werd alleen gespuid om zoutindringing tegen te gaan en werd het water zoveel mogelijk vastgehouden. Het spuien ging ten koste van het meerpeil. Hierdoor zijn de meerpeilen van het IJsselmeer en Markermeer lager uitgekomen, dan wanneer er niet tegen zoutindringing was gespuid (zoals in 2018). De beschikbaarheid van de spuisluizen in de Afsluitdijk was de gehele droogteperiode 60% i.v.m. werkzaamheden project Afsluitdijk.
 
-- **5 juli** De waterbeheerders in de regio werden geïnformeerd over het opzetten van het peil van het IJsselmeer en Markermeer. De peilopzet lukte slechts gedeeltelijk door de snelle afname van de Rijnafvoer en de toenemende warmte en droogte.
+- **5 juli:** De waterbeheerders in de regio werden geïnformeerd over het opzetten van het peil van het IJsselmeer en Markermeer. De peilopzet lukte slechts gedeeltelijk door de snelle afname van de Rijnafvoer en de toenemende warmte en droogte.
 
-- **20 juli** De Landelijke Commissie Waterverdeling (LCW) schaalde op naar niveau 1: dreigend watertekort.
+- **20 juli:** De Landelijke Commissie Waterverdeling (LCW) schaalde op naar niveau 1: dreigend watertekort.
 
-- **Vanaf 26 juli** RDO Noord hield wekelijks droogteoverleg. De regionale waterbeheerders werden gevraagd zuinig om te gaan met zoetwater. Tijdens de droogteperiode werd binnen RDO Noord niet gekort op de waterinname. Ook zijn bij bepaalde schutsluizen beperkingen opgelegd. Hoe deze beperkingen eruit hebben gezien is niet bekend bij ons.
+- **Vanaf 26 juli:** RDO Noord hield wekelijks droogteoverleg. De regionale waterbeheerders werden gevraagd zuinig om te gaan met zoetwater. Tijdens de droogteperiode werd binnen RDO Noord niet gekort op de waterinname. Ook zijn bij bepaalde schutsluizen beperkingen opgelegd. Hoe deze beperkingen eruit hebben gezien is niet bekend bij ons.
 
-- **3 augustus** LCW en RDO Noord schaalden op naar niveau 2: feitelijk watertekort.
+- **3 augustus:** LCW en RDO Noord schaalden op naar niveau 2: feitelijk watertekort.
 
-- **Vanaf 25 augustus** Voor het herstel van het streefpeil van het stuwpand Driel – Amerongen is landelijk besloten om vanaf 25 augustus tijdelijk ongeveer 15 m3/s meer via stuw Driel in te laten. Dit betekende ook 15 m3/s minder via de IJssel naar het IJsselmeer.
+- **Vanaf 25 augustus:** Voor het herstel van het streefpeil van het stuwpand Driel – Amerongen is landelijk besloten om vanaf 25 augustus tijdelijk ongeveer 15 m3/s meer via stuw Driel in te laten. Dit betekende ook 15 m3/s minder via de IJssel naar het IJsselmeer.
 
-- **20 september** RDO Noord schaalde af naar niveau 0: normaal beheer.
+- **20 september:** RDO Noord schaalde af naar niveau 0: normaal beheer.
 
-- **Vanaf 21 september** Naast het spuien met standaarddebieten van 40–70 m³/s om zoutindringing tegen te gaan, werd extra gespuid om zout uit het IJsselmeer af te voeren. Door toenemende wind mengde zout uit diepere delen zich met de bovenliggende waterlagen, waardoor het beter kon worden afgevoerd. Dit voorkwam dat de chlorideconcentraties in het meer hoger zijn opgelopen. Figuur \@ref(fig:windevent2022) laat zien hoe een krachtige noordwestenwind het zoute water uit de diepere lagen mengde met het water erboven. Daardoor daalde de chlorideconcentratie op grotere diepte en steeg die nabij het oppervlak. Toen de wind afnam, daalde de concentratie nabij het oppervlak weer en steeg die op grotere diepte. Op diepte bleef de concentratie echter lager dan vóór de menging. Mogelijk is een deel van het zout door spuien afgevoerd. Afhankelijk van wind kan het ook meer richting het meer zijn verplaatst.
+- **Vanaf 21 september:** Naast het spuien met standaarddebieten van 40–70 m³/s om zoutindringing tegen te gaan, werd extra gespuid om zout uit het IJsselmeer af te voeren. Door toenemende wind mengde zout uit diepere delen zich met de bovenliggende waterlagen, waardoor het beter kon worden afgevoerd. Dit voorkwam dat de chlorideconcentraties in het meer hoger zijn opgelopen. Figuur \@ref(fig:windevent2022) laat zien hoe een krachtige noordwestenwind het zoute water uit de diepere lagen mengde met het water erboven. Daardoor daalde de chlorideconcentratie op grotere diepte en steeg die nabij het oppervlak. Toen de wind afnam, daalde de concentratie nabij het oppervlak weer en steeg die op grotere diepte. Op diepte bleef de concentratie echter lager dan vóór de menging. Mogelijk is een deel van het zout door spuien afgevoerd. Afhankelijk van wind kan het ook meer richting het meer zijn verplaatst.
 
-- **1 oktober** De gehele droogteperiode 2022 is er niet gekort op water bij de waterverdeling binnen RDO Noord. Wel is zuinig omgegaan met water en zijn maatregelen genomen tegen zoutindringing. Ook zijn schutsluizen minimaal in bedrijf genomen om minder zoutwater binnen te krijgen in de zoetwatersystemen van waterbeheerders. Per 1 oktober zijn de schutsluizen van RWS MNN weer normaal in bedrijf genomen.
+- **1 oktober:** De gehele droogteperiode 2022 is er niet gekort op water bij de waterverdeling binnen RDO Noord. Wel is zuinig omgegaan met water en zijn maatregelen genomen tegen zoutindringing. Ook zijn schutsluizen minimaal in bedrijf genomen om minder zoutwater binnen te krijgen in de zoetwatersystemen van waterbeheerders. Per 1 oktober zijn de schutsluizen van RWS MNN weer normaal in bedrijf genomen.
 
 ```{r windevent2022, out.width='70%', echo=FALSE, fig.cap="Windsnelheid [m/s] en -richting bij Stavoren (boven) en chlorideconcentratie in de vaargeul bij Den Oever [mg/l] (onder) voor de periode van 14 september t/m 29 september 2022. Dit is een snapshot uit de interactieve figuur in paragraaf 2.1."}
 knitr::include_graphics("images/windevent2022.png")
@@ -174,6 +174,7 @@ De meetgegevens laten zien hoe de zoutgehalten zich rond de beschreven ingrepen 
 
 De zoutlast via de spui- en schutsluizen is met de huidige registraties niet betrouwbaar te kwantificeren. Een deel van de benodigde gegevens wordt al vastgelegd. Voor een betrouwbare kwantificering is het nodig om alle meet- en bedieningsgegevens die van invloed zijn op het peil en de zoutgehalten gelijktijdig vast te leggen. Per type sluis gaat het om de volgende gegevens:
 
-• Spuisluizen: schuifstanden, het lekoppervlak en metingen van het zoutgehalte op verschillende diepten aan weerszijden van de sluizen. Met deze gegevens zijn de in- en uitgaande debieten en de bijbehorende zoutgehalten te bepalen. • Schutsluizen: de tijd dat de deuren openstaan en metingen van het zoutgehalte op verschillende diepten aan weerszijden van de sluizen en buiten de voorhavens. Met de zeesluisformulering (ZSF) zijn de debieten en bijbehorende zoutgehalten te bepalen. Voor een volledige bepaling zijn ook gegevens over passerende schepen nodig, al is hun bijdrage beperkt.
+- Spuisluizen: schuifstanden, het lekoppervlak en metingen van het zoutgehalte op verschillende diepten aan weerszijden van de sluizen. Met deze gegevens zijn de in- en uitgaande debieten en de bijbehorende zoutgehalten te bepalen. 
+- Schutsluizen: de tijd dat de deuren openstaan en metingen van het zoutgehalte op verschillende diepten aan weerszijden van de sluizen en buiten de voorhavens. Met de zeesluisformulering (ZSF) zijn de debieten en bijbehorende zoutgehalten te bepalen. Voor een volledige bepaling zijn ook gegevens over passerende schepen nodig, al is hun bijdrage beperkt.
 
 Volledige registraties tijdens het reguliere beheer bieden een referentie om het verwachte effect van een maatregel in te schatten. Door dezelfde gegevens ook tijdens de inzet vast te leggen, kan die inschatting aan de waarnemingen worden getoetst.
