@@ -7,7 +7,7 @@
 theme_wq = theme_bw()
 ```
 
-Dit hoofdstuk beschrijft de werking van het watersysteem, de belangrijkste fysische processen, relevante bedreigingen en risico’s, en mogelijke beheermaatregelen en handelingsperspectieven. Dit deel vormt de inhoudelijke basis voor de interpretatie van de gegevens in het dynamische deel (Hoofdstuk \@ref(systeemanalyse)).
+Dit hoofdstuk beschrijft de werking van het watersysteem, de belangrijkste fysische processen, relevante bedreigingen en risico’s, en mogelijke beheermaatregelen en handelingsperspectieven. Dit deel vormt de inhoudelijke basis voor de interpretatie van de gegevens in het dynamische deel (Hoofdstuk \@ref(meetdata)).
 
 ## Systeembeschrijving
 
@@ -15,7 +15,7 @@ Dit hoofdstuk beschrijft de werking van het watersysteem, de belangrijkste fysis
 
 Het IJsselmeergebied is het grootste zoetwaterreservoir van Nederland en vervult een belangrijke functie binnen het nationale waterbeheer. Het gebied bestaat uit het IJsselmeer, het Markermeer en de Randmeren (zie Figuur \@ref(fig:overzichtskaart)). Deze rapportage richt zich primair op de verzilting van het IJsselmeer en voor zover kennis en data bekend is, wordt het Markermeer ook meegenomen.
 
-```{r overzichtskaart, echo=FALSE, out.width="60%", fig.cap="Overzichtskaart IJsselmeergebied. Bron: Ministerie van Infrastructuur en Waterstaat (2024)."}
+```{r overzichtskaart, echo=FALSE, out.width="50%", fig.cap="Overzichtskaart IJsselmeergebied. Bron: Ministerie van Infrastructuur en Waterstaat (2024)."}
 knitr::include_graphics("images/overzichtskaart.png")
 ```
 
@@ -81,7 +81,7 @@ In de zomer zijn de bandbreedtes van IJsselmeer en Markermeer gelijk (tussen de 
 
 In de winter wordt gestreefd naar een lager meerpeil van minimaal –0,40 m NAP voor het IJsselmeer en Markermeer. Dit biedt extra ruimte om tijdelijk water te bergen bij bijvoorbeeld hoge IJsselafvoeren en maakt regionale afvoer naar het IJsselmeergebied eenvoudiger.
 
-```{r peilverloop, echo=FALSE, out.width="60%", fig.cap="Bandbreedte voor het peilbeheer en beoogd peilverloop voor het IJsselmeer (bovenste afbeelding), het Markermeer (middelste afbeelding) en de Veluwerandmeren (onderste afbeelding). Bron: Rijkswaterstaat (2018)."}
+```{r peilverloop, echo=FALSE, out.width="50%", fig.cap="Bandbreedte voor het peilbeheer en beoogd peilverloop voor het IJsselmeer (bovenste afbeelding), het Markermeer (middelste afbeelding) en de Veluwerandmeren (onderste afbeelding). Bron: Rijkswaterstaat (2018a)."}
 knitr::include_graphics("images/beoogd-peilverloop.png")
 ```
 
@@ -137,9 +137,9 @@ Voor 2021 is een maandelijkse water- en zoutbalans beschikbaar, opgesteld met de
 
 Figuur \@ref(fig:waterbalans) toont de watervraag en het wateraanbod in september 2021 voor zowel het IJsselmeer als Markermeer. In de zomer vormt de regionale watervraag doorgaans een groot deel van de totale vraag van het IJsselmeer (Hydrologic, 2021), hoewel dat in september 2021 relatief meeviel. Ook is veel water nodig om verzilting tegen te gaan door te spuien via de Afsluitdijk. In september 2021 nam spuien driekwart van de totale watervraag voor zijn rekening. Hoeveel water onder verschillende omstandigheden nodig is om verzilting tegen te gaan, is nog onzeker. Deltares (2026b) onderzoekt welke spuistrategie het meest effectief is. Ook verdamping was een belangrijke post, terwijl de watervraag vanuit het Markermeer in 2021 vrijwel verwaarloosbaar was.
 
-In september 2021 leverde de IJssel het meeste water. Neerslag, aanvoer vanuit het Zwarte Water en overige bronnen waren beperkt en droegen elk ongeveer evenveel bij. Doordat de IJsselafvoer niet extreem laag was, bleef het watertekort beperkt tot circa 20 miljoen m<sup>3.
+In september 2021 leverde de IJssel het meeste water. Neerslag, aanvoer vanuit het Zwarte Water en overige bronnen waren beperkt en droegen elk ongeveer evenveel bij. Doordat de IJsselafvoer niet extreem laag was, bleef het watertekort beperkt tot circa 20 miljoen m^3^.
 
-In september 2021 had het Markermeer een watertekort van circa 15 miljoen m<sup>3. Relatief gezien is dit tekort veel groter dan dat van het IJsselmeer. Verdamping was veruit de grootste post aan de vraagzijde. Water uit het IJsselmeer, neerslag en regionale aanvoer droegen in vergelijkbare mate bij aan het wateraanbod.
+In september 2021 had het Markermeer een watertekort van circa 15 miljoen m^3^. Relatief gezien is dit tekort veel groter dan dat van het IJsselmeer. Verdamping was veruit de grootste post aan de vraagzijde. Water uit het IJsselmeer, neerslag en regionale aanvoer droegen in vergelijkbare mate bij aan het wateraanbod.
 
 ```{r waterbalans, echo=FALSE, out.width="60%", fig.cap="Totale watervraag en wateraanbod voor september 2021 voor het IJsselmeer (links) en Markermeer (rechts). Let op de y-as is verschillend voor IJsselmeer en Markermeer. Gebaseerd op de macro BALANS opgestelde water- en zoutbalans (Rura-Arnhem, 2023)."}
 knitr::include_graphics("images/waterbalans.png")
