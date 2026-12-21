@@ -41,7 +41,7 @@ De zoutfiguren tonen gemeten chlorideconcentraties in mg/l. Waar beschikbaar wor
 ## Ontbrekende waarden
 Ontbrekende waarden in de figuren duiden op het ontbreken van gegevens voor de betreffende locatie of periode en mogen niet worden geïnterpreteerd als nulwaarden.
 
-# Aannvullende figuren (#extrafiguren)
+# Aannvullende figuren {#extrafiguren}
 ## Water {#water}
 Deze paragraaf beschrijft de verschillende componenten van de waterbalans van het IJsselmeer. Eerst worden de verschillende posten van wateraanvoer en -afvoer afzondelijk gepresenteerd. Vervolgens worden deze componenten samengebracht in één waterbalans op dagbasis voor de jaren 2018 t/m 2022. 
 
