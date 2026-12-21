@@ -76,9 +76,8 @@ meetreeksen-uit-wadar
 brondata-1
 reeksen-en-meetlocaties
 ontbrekende-waarden
-aannvullende-figuren-extrafiguren
+extrafiguren
 water
-wind
 zout
 ijsselmeer
 markermeer

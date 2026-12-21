@@ -1,0 +1,543 @@
+<!DOCTYPE html>
+<html lang="" xml:lang="">
+<head>
+
+  <meta charset="utf-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <title>B Aannvullende figuren | Welkom bij de Digitale Systeemrapportage van het IJsselmeer</title>
+  <meta name="description" content="B Aannvullende figuren | Welkom bij de Digitale Systeemrapportage van het IJsselmeer" />
+  <meta name="generator" content="bookdown 0.46 and GitBook 2.6.7" />
+
+  <meta property="og:title" content="B Aannvullende figuren | Welkom bij de Digitale Systeemrapportage van het IJsselmeer" />
+  <meta property="og:type" content="book" />
+  
+  
+  
+
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="B Aannvullende figuren | Welkom bij de Digitale Systeemrapportage van het IJsselmeer" />
+  
+  
+  
+
+
+
+
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black" />
+  
+  
+<link rel="prev" href="data.html"/>
+
+<script src="libs/jquery-3.6.0/jquery-3.6.0.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/fuse.js@6.4.6/dist/fuse.min.js"></script>
+<link href="libs/gitbook-2.6.7/css/style.css" rel="stylesheet" />
+<link href="libs/gitbook-2.6.7/css/plugin-table.css" rel="stylesheet" />
+<link href="libs/gitbook-2.6.7/css/plugin-bookdown.css" rel="stylesheet" />
+<link href="libs/gitbook-2.6.7/css/plugin-highlight.css" rel="stylesheet" />
+<link href="libs/gitbook-2.6.7/css/plugin-search.css" rel="stylesheet" />
+<link href="libs/gitbook-2.6.7/css/plugin-fontsettings.css" rel="stylesheet" />
+<link href="libs/gitbook-2.6.7/css/plugin-clipboard.css" rel="stylesheet" />
+
+
+
+
+
+
+
+
+<link href="libs/anchor-sections-1.1.0/anchor-sections.css" rel="stylesheet" />
+<link href="libs/anchor-sections-1.1.0/anchor-sections-hash.css" rel="stylesheet" />
+<script src="libs/anchor-sections-1.1.0/anchor-sections.js"></script>
+<link href="libs/htmltools-fill-0.5.9/fill.css" rel="stylesheet" />
+<script src="libs/htmlwidgets-1.6.4/htmlwidgets.js"></script>
+<link href="libs/leaflet-1.3.1/leaflet.css" rel="stylesheet" />
+<script src="libs/leaflet-1.3.1/leaflet.js"></script>
+<link href="libs/leafletfix-1.0.0/leafletfix.css" rel="stylesheet" />
+<script src="libs/proj4-2.6.2/proj4.min.js"></script>
+<script src="libs/Proj4Leaflet-1.0.1/proj4leaflet.js"></script>
+<link href="libs/rstudio_leaflet-1.3.1/rstudio_leaflet.css" rel="stylesheet" />
+<script src="libs/leaflet-binding-2.2.3/leaflet.js"></script>
+<script src="libs/leaflet-providers-2.0.0/leaflet-providers_2.0.0.js"></script>
+<script src="libs/leaflet-providers-plugin-2.2.3/leaflet-providers-plugin.js"></script>
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.1.1/jquery.min.js"></script>
+
+<style>
+.zoomDiv {
+  opacity: 0;
+  position:absolute;
+  top: 50%;
+  left: 50%;
+  z-index: 50;
+  transform: translate(-50%, -50%);
+  box-shadow: 0px 0px 50px #888888;
+  max-height:100%; 
+  overflow: scroll;
+}
+
+.zoomImg {
+  width: 100%;
+}
+</style>
+
+
+<script type="text/javascript">
+  $(document).ready(function() {
+    $('body').prepend("<div class=\"zoomDiv\"><img src=\"\" class=\"zoomImg\"></div>");
+    // onClick function for all plots (img's)
+    $('img:not(.zoomImg):not(.logo)').click(function() {
+      $('.zoomImg').attr('src', $(this).attr('src'));
+      $('.zoomDiv').css({opacity: '1', width: '60%'});
+    });
+    // onClick function for zoomImg
+    $('img.zoomImg').click(function() {
+      $('.zoomDiv').css({opacity: '0', width: '0%'});
+    });
+  });
+</script>
+
+
+
+<style type="text/css">
+  
+  div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+</style>
+<style type="text/css">
+/* Used with Pandoc 2.11+ new --citeproc when CSL is used */
+div.csl-bib-body { }
+div.csl-entry {
+  clear: both;
+}
+.hanging div.csl-entry {
+  margin-left:2em;
+  text-indent:-2em;
+}
+div.csl-left-margin {
+  min-width:2em;
+  float:left;
+}
+div.csl-right-inline {
+  margin-left:2em;
+  padding-left:1em;
+}
+div.csl-indent {
+  margin-left: 2em;
+}
+</style>
+
+<link rel="stylesheet" href="navbar/navbar.css" type="text/css" />
+<link rel="stylesheet" href="style/deltares.css" type="text/css" />
+</head>
+
+<body>
+
+
+
+  <div class="book without-animation with-summary font-size-2 font-family-1" data-basepath=".">
+
+    <div class="book-summary">
+      <nav role="navigation">
+
+<ul class="summary">
+<li><a href="./index.html">Digitale Systeemrapportage IJsselmeergebied</a></li>
+
+<li class="divider"></li>
+<li><a href="index.html#section" id="toc-section"></a></li>
+<li class="chapter" data-level="1" data-path="introductie.html"><a href="introductie.html"><i class="fa fa-check"></i><b>1</b> Inleiding</a>
+<ul>
+<li class="chapter" data-level="1.1" data-path="introductie.html"><a href="introductie.html#achtergrond"><i class="fa fa-check"></i><b>1.1</b> Achtergrond</a></li>
+<li class="chapter" data-level="1.2" data-path="introductie.html"><a href="introductie.html#doel-digitale-systeemrapportage"><i class="fa fa-check"></i><b>1.2</b> Doel Digitale Systeemrapportage</a></li>
+<li class="chapter" data-level="1.3" data-path="introductie.html"><a href="introductie.html#verwerkte-gegevens"><i class="fa fa-check"></i><b>1.3</b> Verwerkte gegevens</a></li>
+<li class="chapter" data-level="1.4" data-path="introductie.html"><a href="introductie.html#leeswijzer"><i class="fa fa-check"></i><b>1.4</b> Leeswijzer</a></li>
+</ul></li>
+<li class="chapter" data-level="2" data-path="meetdata.html"><a href="meetdata.html"><i class="fa fa-check"></i><b>2</b> Historische gegevens (2018-2022)</a>
+<ul>
+<li class="chapter" data-level="2.1" data-path="meetdata.html"><a href="meetdata.html#interactieve-figuur"><i class="fa fa-check"></i><b>2.1</b> Interactieve figuur</a></li>
+<li class="chapter" data-level="2.2" data-path="meetdata.html"><a href="meetdata.html#inventaristatie-van-gedane-ingrepen-toestand-objecten"><i class="fa fa-check"></i><b>2.2</b> Inventaristatie van gedane ingrepen (toestand objecten)</a>
+<ul>
+<li class="chapter" data-level="2.2.1" data-path="meetdata.html"><a href="meetdata.html#zomer-2018"><i class="fa fa-check"></i><b>2.2.1</b> Zomer 2018</a></li>
+<li class="chapter" data-level="2.2.2" data-path="meetdata.html"><a href="meetdata.html#zomer-2022"><i class="fa fa-check"></i><b>2.2.2</b> Zomer 2022</a></li>
+<li class="chapter" data-level="2.2.3" data-path="meetdata.html"><a href="meetdata.html#discussie"><i class="fa fa-check"></i><b>2.2.3</b> Discussie</a></li>
+</ul></li>
+</ul></li>
+<li class="chapter" data-level="3" data-path="systeemanalyse.html"><a href="systeemanalyse.html"><i class="fa fa-check"></i><b>3</b> Systeembeschrijving, processen en beheermaatregelen</a>
+<ul>
+<li class="chapter" data-level="3.1" data-path="systeemanalyse.html"><a href="systeemanalyse.html#systeembeschrijving"><i class="fa fa-check"></i><b>3.1</b> Systeembeschrijving</a>
+<ul>
+<li class="chapter" data-level="3.1.1" data-path="systeemanalyse.html"><a href="systeemanalyse.html#beschrijving-watersysteem"><i class="fa fa-check"></i><b>3.1.1</b> Beschrijving watersysteem</a></li>
+<li class="chapter" data-level="3.1.2" data-path="systeemanalyse.html"><a href="systeemanalyse.html#functies"><i class="fa fa-check"></i><b>3.1.2</b> Functies</a></li>
+<li class="chapter" data-level="3.1.3" data-path="systeemanalyse.html"><a href="systeemanalyse.html#peilbeheer"><i class="fa fa-check"></i><b>3.1.3</b> Peilbeheer</a></li>
+<li class="chapter" data-level="3.1.4" data-path="systeemanalyse.html"><a href="systeemanalyse.html#bodemligging"><i class="fa fa-check"></i><b>3.1.4</b> Bodemligging</a></li>
+<li class="chapter" data-level="3.1.5" data-path="systeemanalyse.html"><a href="systeemanalyse.html#water-aan--en-afvoer"><i class="fa fa-check"></i><b>3.1.5</b> Water aan- en afvoer</a></li>
+<li class="chapter" data-level="3.1.6" data-path="systeemanalyse.html"><a href="systeemanalyse.html#zoutbeheer"><i class="fa fa-check"></i><b>3.1.6</b> Zoutbeheer</a></li>
+<li class="chapter" data-level="3.1.7" data-path="systeemanalyse.html"><a href="systeemanalyse.html#water--en-zoutbalans"><i class="fa fa-check"></i><b>3.1.7</b> Water- en zoutbalans</a></li>
+</ul></li>
+<li class="chapter" data-level="3.2" data-path="systeemanalyse.html"><a href="systeemanalyse.html#belangrijkste-fysische-processen"><i class="fa fa-check"></i><b>3.2</b> Belangrijkste fysische processen</a></li>
+<li class="chapter" data-level="3.3" data-path="systeemanalyse.html"><a href="systeemanalyse.html#bedreigingen-en-risicos"><i class="fa fa-check"></i><b>3.3</b> Bedreigingen en risico’s</a></li>
+<li class="chapter" data-level="3.4" data-path="systeemanalyse.html"><a href="systeemanalyse.html#maatregelen-en-handelingsperspectieven"><i class="fa fa-check"></i><b>3.4</b> Maatregelen en handelingsperspectieven</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="references.html"><a href="references.html"><i class="fa fa-check"></i>References</a></li>
+<li class="appendix"><span><b>Appendix</b></span></li>
+<li class="chapter" data-level="A" data-path="data.html"><a href="data.html"><i class="fa fa-check"></i><b>A</b> Overzicht gebruikte data</a>
+<ul>
+<li class="chapter" data-level="A.1" data-path="data.html"><a href="data.html#water--en-zoutbalansen"><i class="fa fa-check"></i><b>A.1</b> Water- en zoutbalansen</a>
+<ul>
+<li class="chapter" data-level="A.1.1" data-path="data.html"><a href="data.html#brondata"><i class="fa fa-check"></i><b>A.1.1</b> Brondata</a></li>
+<li class="chapter" data-level="A.1.2" data-path="data.html"><a href="data.html#weergave-in-de-rapportage"><i class="fa fa-check"></i><b>A.1.2</b> Weergave in de rapportage</a></li>
+</ul></li>
+<li class="chapter" data-level="A.2" data-path="data.html"><a href="data.html#meetreeksen-uit-wadar"><i class="fa fa-check"></i><b>A.2</b> Meetreeksen uit WADAR</a>
+<ul>
+<li class="chapter" data-level="A.2.1" data-path="data.html"><a href="data.html#brondata-1"><i class="fa fa-check"></i><b>A.2.1</b> Brondata</a></li>
+<li class="chapter" data-level="A.2.2" data-path="data.html"><a href="data.html#reeksen-en-meetlocaties"><i class="fa fa-check"></i><b>A.2.2</b> Reeksen en meetlocaties</a></li>
+</ul></li>
+<li class="chapter" data-level="A.3" data-path="data.html"><a href="data.html#ontbrekende-waarden"><i class="fa fa-check"></i><b>A.3</b> Ontbrekende waarden</a></li>
+</ul></li>
+<li class="chapter" data-level="B" data-path="extrafiguren.html"><a href="extrafiguren.html"><i class="fa fa-check"></i><b>B</b> Aannvullende figuren</a>
+<ul>
+<li class="chapter" data-level="B.1" data-path="extrafiguren.html"><a href="extrafiguren.html#water"><i class="fa fa-check"></i><b>B.1</b> Water</a></li>
+<li class="chapter" data-level="B.2" data-path="extrafiguren.html"><a href="extrafiguren.html#zout"><i class="fa fa-check"></i><b>B.2</b> Zout</a>
+<ul>
+<li class="chapter" data-level="B.2.1" data-path="extrafiguren.html"><a href="extrafiguren.html#ijsselmeer"><i class="fa fa-check"></i><b>B.2.1</b> IJsselmeer</a></li>
+<li class="chapter" data-level="B.2.2" data-path="extrafiguren.html"><a href="extrafiguren.html#markermeer"><i class="fa fa-check"></i><b>B.2.2</b> Markermeer</a></li>
+</ul></li>
+</ul></li>
+<li class="divider"></li>
+<li><a href="https://bookdown.org/yihui/bookdown/" target="blank">Published with bookdown</a></li>
+
+</ul>
+
+      </nav>
+    </div>
+
+    <div class="book-body">
+      <div class="body-inner">
+        <div class="book-header" role="navigation">
+          <h1>
+            <i class="fa fa-circle-o-notch fa-spin"></i><a href="./">Welkom bij de Digitale Systeemrapportage van het IJsselmeer</a>
+          </h1>
+        </div>
+
+        <div class="page-wrapper" tabindex="-1" role="main">
+          <div class="page-inner">
+
+            <section class="normal" id="section-">
+<!DOCTYPE html>
+<html>
+<head>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+<link rel="shortcut icon" type="image/jpg" href="navbar/images/icon-deltares.svg"/>
+</head>
+<body>
+
+<nav class="navigation-bar">
+    <a href="index.html"><i class="fa fa-home"></i></a>
+    <div class="logos">
+        <img class="logo" src="navbar/images/deltares_logo.png" />
+        <img class="logo" src="navbar/images/rws_logo_cropped.png" />
+    </div>
+</nav>
+
+</body>
+</html>
+<div id="extrafiguren" class="section level1 hasAnchor" number="5">
+<h1><span class="header-section-number">B</span> Aannvullende figuren<a href="extrafiguren.html#extrafiguren" class="anchor-section" aria-label="Anchor link to header"></a></h1>
+<div id="water" class="section level2 hasAnchor" number="5.1">
+<h2><span class="header-section-number">B.1</span> Water<a href="extrafiguren.html#water" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p>Deze paragraaf beschrijft de verschillende componenten van de waterbalans van het IJsselmeer. Eerst worden de verschillende posten van wateraanvoer en -afvoer afzondelijk gepresenteerd. Vervolgens worden deze componenten samengebracht in één waterbalans op dagbasis voor de jaren 2018 t/m 2022.</p>
+<div class="figure"><span style="display:block;" id="fig:01-Debiet-IJssel"></span>
+<img src="images/debiet/WADAR_debiet_olst_20260824.png" alt="Gemiddelde IJsselafvoer per dag bij Olst." width="100%" />
+<p class="caption">
+Figuur B.1: Gemiddelde IJsselafvoer per dag bij Olst.
+</p>
+</div>
+<div class="figure"><span style="display:block;" id="fig:02-Debiet-Lorentzsluizen"></span>
+<img src="images/debiet/carlijn_debiet_YMR_Lorentz_spuisluizen_Afsluitdijk_20261125.png" alt="Gemiddeld spuidebiet per dag Lorentz spuisluizen." width="100%" />
+<p class="caption">
+Figuur B.2: Gemiddeld spuidebiet per dag Lorentz spuisluizen.
+</p>
+</div>
+<div class="figure"><span style="display:block;" id="fig:03-Debiet-Stevinssluizen"></span>
+<img src="images/debiet/carlijn_debiet_YMR_Stevin_spuisluizen_Afsluitdijk_20261125.png" alt="Gemiddeld spuidebiet per dag Stevin spuisluizen." width="100%" />
+<p class="caption">
+Figuur B.3: Gemiddeld spuidebiet per dag Stevin spuisluizen.
+</p>
+</div>
+<div class="figure"><span style="display:block;" id="fig:04-Debiet-Houtribsluis"></span>
+<img src="images/debiet/WADAR_debiet_lelystad_houtribsluis_noord_20260824.png" alt="Gemiddeld spuidebiet per dag Houtribsluis noord." width="100%" />
+<p class="caption">
+Figuur B.4: Gemiddeld spuidebiet per dag Houtribsluis noord.
+</p>
+</div>
+<div class="figure"><span style="display:block;" id="fig:05-Debiet-Krabbersgatsluizen"></span>
+<img src="images/debiet/WADAR_debiet_krabbersgat_ijsselmeer_20260824.png" alt="Gemiddeld spuidebiet per dag Krabbersgat." width="100%" />
+<p class="caption">
+Figuur B.5: Gemiddeld spuidebiet per dag Krabbersgat.
+</p>
+</div>
+<div class="figure"><span style="display:block;" id="fig:06-Debiet-overig"></span>
+<img src="images/debiet/carlijn_debiet_overig_YMR_20261125.png" alt="Overige regionale watervraag." width="100%" />
+<p class="caption">
+Figuur B.6: Overige regionale watervraag.
+</p>
+</div>
+<div class="figure"><span style="display:block;" id="fig:01-Berging-IJsselmeer"></span>
+<img src="images/debiet/carlijn_debiet_YMR_Berging_IJsselmeer_20261125.png" alt="Berging IJsselmeer." width="100%" />
+<p class="caption">
+Figuur B.7: Berging IJsselmeer.
+</p>
+</div>
+<div class="figure"><span style="display:block;" id="fig:01-Neerslag"></span>
+<img src="images/debiet/carlijn_debiet_YMR_Neerslag_20261125.png" alt="Neerslag op dagbasis IJsselmeer." width="100%" />
+<p class="caption">
+Figuur B.8: Neerslag op dagbasis IJsselmeer.
+</p>
+</div>
+<div class="figure"><span style="display:block;" id="fig:02-Verdamping"></span>
+<img src="images/debiet/carlijn_debiet_YMR_Verdamping_20261125.png" alt="Verdamping op dagbasis IJsselmeer." width="100%" />
+<p class="caption">
+Figuur B.9: Verdamping op dagbasis IJsselmeer.
+</p>
+</div>
+<div class="figure"><span style="display:block;" id="fig:01-waterbalans-abs"></span>
+<img src="images/waterbalans/daily_in_out_netto_flow_YMR_20261125.png" alt="Waterbalans op dagbasis IJsselmeer." width="100%" />
+<p class="caption">
+Figuur B.10: Waterbalans op dagbasis IJsselmeer.
+</p>
+</div>
+<div class="figure"><span style="display:block;" id="fig:02-waterbalans-rel"></span>
+<img src="images/waterbalans/monthly_in_out_percentage_YMR_20261125.png" alt="Maandelijkse waterbalans relatief." width="100%" />
+<p class="caption">
+Figuur B.11: Maandelijkse waterbalans relatief.
+</p>
+</div>
+<!--
+## Wind {#wind}
+
+De onderstaande interactieve figuur toont de windsnelheid en windrichting op meetlocatie Stavoren. Wind is een belangrijke sturende factor binnen het watersysteem en heeft invloed op onder andere waterstanden, menging van de waterkolom en de verspreiding van stoffen. De tijdreeksen laten zowel seizoensgebonden patronen als kortdurende stormachtige gebeurtenissen zien. Linksboven in de figuur kan het jaar via een drop-down menu aangepast worden. 
+
+<iframe
+      src="images/wind/wind_speed_direction_Stavoren_IJsselmeer.html"
+      width="100%"
+      height="650px"
+      style="border:none;">
+   </iframe>
+
+
+
+-->
+</div>
+<div id="zout" class="section level2 hasAnchor" number="5.2">
+<h2><span class="header-section-number">B.2</span> Zout<a href="extrafiguren.html#zout" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p>De onderstaande figuren tonen de gemeten chlorideconcentraties op verschillende dieptes voor de volgende meetpunten: Andijk, PWN, Den Oever (IJsselmeer binnenhaven; spuisluis binnen; Waddenzee voorhaven kolk; IJsselmeer Vaargeul; Stevinsluizen zuid), Kornwerderzand (IJsselmeer binnenhaven; Waddenzee voorhaven kolk; IJsselmeer Middelgronden; IJsselmeer spui; IJsselmeer vaargeul; Spuihaven zuid), Vrouwezand, Gemaal Lely, Gemaal Blocq van Kuffeler (hoog; laag), Gemaal Zeeburg, Schellingwouderbrug en Spui Schellingwoude. Wanneer er geen data te zien zijn, betekent dit dat deze gegevens niet beschikbaar zijn.</p>
+<div id="ijsselmeer" class="section level3 hasAnchor" number="5.2.1">
+<h3><span class="header-section-number">B.2.1</span> IJsselmeer<a href="extrafiguren.html#ijsselmeer" class="anchor-section" aria-label="Anchor link to header"></a></h3>
+<div class="figure"><span style="display:block;" id="fig:01-Zout-Andijk"></span>
+<img src="images/saliniteit/WADAR_chloride_Andijk_20260824.png" alt="Chloride Andijk" width="100%" />
+<p class="caption">
+Figuur B.12: Chloride Andijk
+</p>
+</div>
+<div class="figure"><span style="display:block;" id="fig:01-Zout-PWN"></span>
+<img src="images/saliniteit/carlijn_chloride_YMR_PWN_&_WRK_III_20260824.png" alt="Chloride PWN" width="100%" />
+<p class="caption">
+Figuur B.13: Chloride PWN
+</p>
+</div>
+<div class="figure"><span style="display:block;" id="fig:02-Zout-Den-oever-IJsselmeer-binnenhaven"></span>
+<img src="images/saliniteit/WADAR_chloride_Den_Oever_IJsselmeer_binnenhaven_20260824.png" alt="Chloride Den Oever binnenhaven" width="100%" />
+<p class="caption">
+Figuur B.14: Chloride Den Oever binnenhaven
+</p>
+</div>
+<div class="figure"><span style="display:block;" id="fig:03-Zout-Den-oever-spuisluis-binnen"></span>
+<img src="images/saliniteit/WADAR_chloride_Den_Oever_spuisluis_binnen_20260824.png" alt="Chloride Den Oever spuisluis binnen" width="100%" />
+<p class="caption">
+Figuur B.15: Chloride Den Oever spuisluis binnen
+</p>
+</div>
+<div class="figure"><span style="display:block;" id="fig:04-Zout-Den-oever-waddenzee"></span>
+<img src="images/saliniteit/WADAR_chloride_Den_Oever_Waddenzee_voorhaven_kolk_20260824.png" alt="Chloride Den Oever voorhaven kolk" width="100%" />
+<p class="caption">
+Figuur B.16: Chloride Den Oever voorhaven kolk
+</p>
+</div>
+<div class="figure"><span style="display:block;" id="fig:05-Zout-Den-oever-vaargeul"></span>
+<img src="images/saliniteit/WADAR_chloride_Den_Oever_IJsselmeer_Vaargeul_20260824.png" alt="Chloride Den Oever Vaargeul" width="100%" />
+<p class="caption">
+Figuur B.17: Chloride Den Oever Vaargeul
+</p>
+</div>
+<div class="figure"><span style="display:block;" id="fig:06-Zout-Den-oever-stevinsluizen-zuid"></span>
+<img src="images/saliniteit/WADAR_chloride_Den_Oever_Stevinsluizen_zuid_20260824.png" alt="Chloride Den Oever Stevinsluizen zuid" width="100%" />
+<p class="caption">
+Figuur B.18: Chloride Den Oever Stevinsluizen zuid
+</p>
+</div>
+<div class="figure"><span style="display:block;" id="fig:07-Zout-Kornwerderzand-IJsselmeer-binnenhaven"></span>
+<img src="images/saliniteit/WADAR_chloride_Kornwerderzand_IJsselmeer_binnenhaven_20260824.png" alt="Chloride Kornwerderzand binnenhaven" width="100%" />
+<p class="caption">
+Figuur B.19: Chloride Kornwerderzand binnenhaven
+</p>
+</div>
+<div class="figure"><span style="display:block;" id="fig:08-Zout-Kornwerderzand-Waddenzee"></span>
+<img src="images/saliniteit/WADAR_chloride_Kornwerderzand_Waddenzee_voorhaven_kolk_20260824.png" alt="Chloride Kornwerderzand Waddenzee" width="100%" />
+<p class="caption">
+Figuur B.20: Chloride Kornwerderzand Waddenzee
+</p>
+</div>
+<div class="figure"><span style="display:block;" id="fig:09-Zout-Kornwerderzand-middelgronden"></span>
+<img src="images/saliniteit/WADAR_chloride_Kornwerderzand_IJsselmeer_Middelgronden_20260824.png" alt="Chloride Kornwerderzand Middelgronden" width="100%" />
+<p class="caption">
+Figuur B.21: Chloride Kornwerderzand Middelgronden
+</p>
+</div>
+<div class="figure"><span style="display:block;" id="fig:10-Zout-Kornwerderzand-spui"></span>
+<img src="images/saliniteit/WADAR_chloride_Kornwerderzand_IJsselmeer_spui_20260824.png" alt="Chloride Kornwerderzand spui" width="100%" />
+<p class="caption">
+Figuur B.22: Chloride Kornwerderzand spui
+</p>
+</div>
+<div class="figure"><span style="display:block;" id="fig:11-Zout-Kornwerderzand-vaargeul"></span>
+<img src="images/saliniteit/WADAR_chloride_Kornwerderzand_IJsselmeer_vaargeul_20260824.png" alt="Chloride Kornwerderzand Vaargeul" width="100%" />
+<p class="caption">
+Figuur B.23: Chloride Kornwerderzand Vaargeul
+</p>
+</div>
+<div class="figure"><span style="display:block;" id="fig:12-Zout-Kornwerderzand-spuihaven-zuid"></span>
+<img src="images/saliniteit/WADAR_chloride_Kornwerderzand_Spuihaven_zuid_20260824.png" alt="Chloride Kornwerderzand spuihaven zuid" width="100%" />
+<p class="caption">
+Figuur B.24: Chloride Kornwerderzand spuihaven zuid
+</p>
+</div>
+<div class="figure"><span style="display:block;" id="fig:13-Zout-Vrouwezand"></span>
+<img src="images/saliniteit/WADAR_chloride_Vrouwezand_meetpaal_20260824.png" alt="Chloride Vrouwezand" width="100%" />
+<p class="caption">
+Figuur B.25: Chloride Vrouwezand
+</p>
+</div>
+<div class="figure"><span style="display:block;" id="fig:14-Zout-gemaal-Lely"></span>
+<img src="images/saliniteit/carlijn_chloride_YMR_gemaal_Lely_Hollands_Kroon_HHNK_20260824.png" alt="Chloride gemaal Lely" width="100%" />
+<p class="caption">
+Figuur B.26: Chloride gemaal Lely
+</p>
+</div>
+</div>
+<div id="markermeer" class="section level3 hasAnchor" number="5.2.2">
+<h3><span class="header-section-number">B.2.2</span> Markermeer<a href="extrafiguren.html#markermeer" class="anchor-section" aria-label="Anchor link to header"></a></h3>
+<div class="figure"><span style="display:block;" id="fig:01-Zout-Blocq-van-Kuffeler-hoog"></span>
+<img src="images/saliniteit/carlijn_chloride_MMR_gemaal_Blocq_van_Kuffeler_hoog_20260824.png" alt="Chloride Blocq-van-Kuffeler-hoog" width="100%" />
+<p class="caption">
+Figuur B.27: Chloride Blocq-van-Kuffeler-hoog
+</p>
+</div>
+<div class="figure"><span style="display:block;" id="fig:02-Zout-Blocq-van-Kuffeler-laag"></span>
+<img src="images/saliniteit/carlijn_chloride_MMR_gemaal_Blocq_van_Kuffeler_laag_20260824.png" alt="Chloride Blocq-van-Kuffeler-laag" width="100%" />
+<p class="caption">
+Figuur B.28: Chloride Blocq-van-Kuffeler-laag
+</p>
+</div>
+<div class="figure"><span style="display:block;" id="fig:03-Zout-gemaal-zeeburg-aanvoer"></span>
+<img src="images/saliniteit/carlijn_chloride_MMR_gemaal_Zeeburg_aanvoer_Amsterdam_20260824.png" alt="Chloride gemaal-zeeburg-aanvoer" width="100%" />
+<p class="caption">
+Figuur B.29: Chloride gemaal-zeeburg-aanvoer
+</p>
+</div>
+<div class="figure"><span style="display:block;" id="fig:04-Zout-gemaal-zeeburg-afvoer"></span>
+<img src="images/saliniteit/carlijn_chloride_MMR_gemaal_Zeeburg_afvoer_Amsterdam_20260824.png" alt="Chloride gemaal-zeeburg-afvoer" width="100%" />
+<p class="caption">
+Figuur B.30: Chloride gemaal-zeeburg-afvoer
+</p>
+</div>
+<div class="figure"><span style="display:block;" id="fig:05-Zout-Oranjesluizen"></span>
+<img src="images/saliniteit/WADAR_chloride_Amsterdam_Schellingwouderbrug_20260824.png" alt="Chloride Schellingwoudebrug" width="100%" />
+<p class="caption">
+Figuur B.31: Chloride Schellingwoudebrug
+</p>
+</div>
+<div class="figure"><span style="display:block;" id="fig:06-Zout-Schellingwoude"></span>
+<img src="images/saliniteit/carlijn_chloride_MMR_spui_Schellingwoude_20260824.png" alt="Chloride Oranjesluizen/Schellingerwoude" width="100%" />
+<p class="caption">
+Figuur B.32: Chloride Oranjesluizen/Schellingerwoude
+</p>
+</div>
+
+</div>
+</div>
+</div>
+
+
+
+
+
+
+
+
+
+            </section>
+
+          </div>
+        </div>
+      </div>
+<a href="data.html" class="navigation navigation-prev navigation-unique" aria-label="Previous page"><i class="fa fa-angle-left"></i></a>
+
+    </div>
+  </div>
+<script src="libs/gitbook-2.6.7/js/app.min.js"></script>
+<script src="libs/gitbook-2.6.7/js/clipboard.min.js"></script>
+<script src="libs/gitbook-2.6.7/js/plugin-search.js"></script>
+<script src="libs/gitbook-2.6.7/js/plugin-sharing.js"></script>
+<script src="libs/gitbook-2.6.7/js/plugin-fontsettings.js"></script>
+<script src="libs/gitbook-2.6.7/js/plugin-bookdown.js"></script>
+<script src="libs/gitbook-2.6.7/js/jquery.highlight.js"></script>
+<script src="libs/gitbook-2.6.7/js/plugin-clipboard.js"></script>
+<script>
+gitbook.require(["gitbook"], function(gitbook) {
+gitbook.start({
+  "sharing": {
+    "github": false,
+    "facebook": true,
+    "twitter": true,
+    "linkedin": false,
+    "weibo": false,
+    "instapaper": false,
+    "vk": false,
+    "whatsapp": false,
+    "all": ["facebook", "twitter", "linkedin", "weibo", "instapaper"]
+  },
+  "fontsettings": {
+    "theme": "white",
+    "family": "sans",
+    "size": 2
+  },
+  "edit": {
+    "link": null,
+    "text": null
+  },
+  "history": {
+    "link": null,
+    "text": null
+  },
+  "view": {
+    "link": null,
+    "text": null
+  },
+  "download": null,
+  "search": {
+    "engine": "fuse",
+    "options": null
+  },
+  "toc": {
+    "collapse": "section"
+  },
+  "toc_float": {
+    "collapsed": false,
+    "smooth_scroll": false
+  }
+});
+});
+</script>
+
+</body>
+
+</html>
