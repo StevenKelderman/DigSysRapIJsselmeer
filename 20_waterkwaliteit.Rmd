@@ -2,7 +2,7 @@
 
 # Historische gegevens (2018-2022) {#meetdata}
 
-Dit hoofdstuk presenteert de beschikbare meetgegevens over water, wind en zout in het IJsselmeergebied voor de periode 2018–2022. Daarnaast bevat het een inventarisatie van de beschikbare informatie van ingrepen die tijdens de droogteperioden van 2018 en 2022 zijn uitgevoerd en wordt er ingezoomd op enkele events.
+Dit hoofdstuk presenteert de beschikbare meetgegevens van water, wind en zout in het IJsselmeergebied voor de periode 2018–2022 (zie Appendix \@ref(data) voor een overzicht van de gebruikte data). Daarnaast bevat het een inventarisatie van de beschikbare informatie van ingrepen die tijdens de droogteperioden van 2018 en 2022 zijn uitgevoerd en wordt er ingezoomd op enkele events.
 
 De meeste hier gepresenteerde zoutconcentraties (mg/l) zijn afgeleid uit metingen van de elektrische geleidbaarheid. Volgens RWS-MN (persoonlijke communicatie) kan deze omrekening de zoutconcentratie met 15–20% onderschatten. De omvang van de onderschatting hangt mogelijk af van de temperatuur en kan bij hogere zoutgehalten groter zijn.
 
@@ -19,7 +19,17 @@ WQ_IJS <- read_delim(path_IJS, delim = ";", guess_max = 1000000, na = c("9999999
 
 ## Interactieve figuur
 
-Figuur \@ref(fig:kaartDDLlocaties) toont welke metingen gebruikt zijn voor het IJsselmeer en Markermeer.
+Deze paragraaf bevat twee interactieve figuren: één voor het IJsselmeer en één voor het Markermeer. Beide figuren bestaan uit drie subfiguren:
+
+- Boven: de waterbalans, met de inkomende en uitgaande daggemiddelde debieten;
+
+- Midden: de windsnelheid en windrichting. Het bijbehorende meetstation is vermeld in de legenda;
+
+- Onder: de chlorideconcentratie (op verschillende dieptes) op een meetlocatie die in de figuur kan worden geselecteerd.
+
+Bovenaan beide interactieve figuren kan een jaar worden geselecteerd. Alle drie de subfiguren tonen vervolgens de gegevens voor het gekozen jaar. Daarnaast is het mogelijk om in te zoomen en om via de legenda afzonderlijke gegevensreeksen aan of uit te zetten.
+
+Figuur \@ref(fig:kaartDDLlocaties) geeft een overzicht van alle locaties die zijn meegenomen bij het opstellen van de waterbalansen voor het IJsselmeer en Markermeer.
 
 ```{r kaartDDLlocaties, cache=F, fig.cap = "Gebruikte meetlocaties."}
 
@@ -78,7 +88,7 @@ cat(
 
 Om een relatie te kunnen leggen tussen optredende condities, genomen maatregelen, en het effect daarvan op het zoutgehalte en de zoutverspreiding in het IJsselmeer zijn voor specifieke jaren gegevens nodig van welke maatregelen precies wanneer zijn genomen en waarom. Daarna kan worden bekeken, als er genoeg metingen zijn, hoe het zoutgehalte zich ontwikkelde. Tot slot kan een relatie worden gezocht tussen opgetreden condities, genomen maatregelen, en mogelijke effecten van de genomen maatregelen.
 
-Voor de beschouwde periode ligt de prioriteit op de droge zomer van 2018 en die van 2022. In de toekomst kunnen hieraan andere periodes worden toegevoegd, zoals andere verziltingsgebeurtenissen (bijvoorbeeld als gevolg van de stroomstoring maart 2026, Deltares (2026a)) of bijvoorbeeld momenten met harde wind om het effect van wind gedreven menging en stroming op zout in het IJsselmeer te duiden.
+Voor de beschouwde periode ligt de prioriteit op de droge zomer van 2018 en die van 2022. In de toekomst kunnen hieraan andere periodes worden toegevoegd, zoals andere verziltingsgebeurtenissen (bijvoorbeeld als gevolg van de stroomstoring maart 2026, Deltares (2026a)) of bijvoorbeeld momenten met harde wind om het effect van windgedreven menging en stroming op zout in het IJsselmeer te duiden.
 
 Hieronder wordt een overzicht gegeven van de genomen maatregelen, de opgetreden condities en mogelijke consequenties van de genomen maatregelen tijdens de zomers van 2018 en 2022. De informatie is aangeleverd door RWS-MN.
 
@@ -92,13 +102,13 @@ Van juni tot en met september 2018 was het zeer droog en warm. Figuur \@ref(fig:
 knitr::include_graphics("images/Qijssel-2018.png")
 ```
 
-Het onderstaande overzicht bundelt het peilbeheer, de zoutbestrijding en de droogtecoördinatie zoals beschreven in de maandtoelichtingen en de verslagen van RDO Noord.
+Het onderstaande overzicht bundelt het peilbeheer, de zoutbestrijding en de droogtecoördinatie zoals beschreven in de maandtoelichtingen en de verslagen van het Regionaal Droogte Overleg (RDO) Noord.
 
 - **29 juni:** Er werd vanwege de droogte gestuurd op -0,17 m NAP in plaats van -0,20 cm NAP voor IJsselmeer een Markermeer.
 
-- **1 juli t/m 21:** augustus Het spuien bij de Afsluitdijk werd stilgelegd, ook via de visintrek-stand, om water vast te houden. Op 21 augustus werd het spuien hervat.
+- **1 juli t/m 21 augustus:** Het spuien bij de Afsluitdijk werd stilgelegd, ook via de visintrek-stand, om water vast te houden. Op 21 augustus werd het spuien hervat.
 
-- **27 juli t/m 17:** augustus Markermeerwater werd via de Zuidersluis, Hoge Vaart en gemaal Lovink naar de Veluwerandmeren geleid om het dalende peil daar tegen te gaan (zie Figuur \@ref(fig:route-vrm)).
+- **27 juli t/m 17 augustus:** Markermeerwater werd via de Zuidersluis, Hoge Vaart en gemaal Lovink naar de Veluwerandmeren geleid om het dalende peil daar tegen te gaan (zie Figuur \@ref(fig:route-vrm)).
 
   Na de neerslag van 8 augustus steeg het peil van de Veluwerandmeren. Op 16 augustus was het streefpeil bereikt en vanaf 17 augustus werd doorvoer gestopt. Er is in totaal bijna 29 miljoen m³ verpompt.
 
@@ -106,7 +116,7 @@ Het onderstaande overzicht bundelt het peilbeheer, de zoutbestrijding en de droo
 knitr::include_graphics("images/route-vrm.png")
 ```
 
-- **Vanaf 19 juli:** Regionaal Droogte Overleg (RDO) Noord kwam wekelijks bijeen, omdat de watervraag en de verdamping groter was dan de aanvoer naar de meren.
+- **Vanaf 19 juli:** RDO Noord kwam wekelijks bijeen, omdat de watervraag en de verdamping groter was dan de aanvoer naar de meren.
 
 - **Vanaf 21 augustus:** Na de neerslag eerder in augustus kon er weer naar de Waddenzee worden gespuid bij Kornwerderzand en Den Oever (zie Figuur \@ref(fig:spuien2018)). Doorspoeling kreeg voorrang om het verhoogde chloridegehalte terug te dringen.
 
@@ -156,21 +166,21 @@ Het onderstaande overzicht bundelt het peilbeheer, de zoutbestrijding en de droo
 
 - **3 augustus:** LCW en RDO Noord schaalden op naar niveau 2: feitelijk watertekort.
 
-- **Vanaf 25 augustus:** Voor het herstel van het streefpeil van het stuwpand Driel – Amerongen is landelijk besloten om vanaf 25 augustus tijdelijk ongeveer 15 m3/s meer via stuw Driel in te laten. Dit betekende ook 15 m3/s minder via de IJssel naar het IJsselmeer.
+- **Vanaf 25 augustus:** Voor het herstel van het streefpeil van het stuwpand Driel – Amerongen is landelijk besloten om vanaf 25 augustus tijdelijk ongeveer 15 m<sup>3</sup>/s meer via stuw Driel in te laten. Dit betekende ook 15 m<sup>3</sup>/s minder via de IJssel naar het IJsselmeer.
 
 - **20 september:** RDO Noord schaalde af naar niveau 0: normaal beheer.
 
 - **Vanaf 21 september:** Naast het spuien met standaarddebieten van 40–70 m³/s om zoutindringing tegen te gaan, werd extra gespuid om zout uit het IJsselmeer af te voeren. Door toenemende wind mengde zout uit diepere delen zich met de bovenliggende waterlagen, waardoor het beter kon worden afgevoerd. Dit voorkwam dat de chlorideconcentraties in het meer hoger zijn opgelopen. Figuur \@ref(fig:windevent2022) laat zien hoe een krachtige noordwestenwind het zoute water uit de diepere lagen mengde met het water erboven. Daardoor daalde de chlorideconcentratie op grotere diepte en steeg die nabij het oppervlak. Toen de wind afnam, daalde de concentratie nabij het oppervlak weer en steeg die op grotere diepte. Op diepte bleef de concentratie echter lager dan vóór de menging. Mogelijk is een deel van het zout door spuien afgevoerd. Afhankelijk van wind kan het ook meer richting het meer zijn verplaatst.
 
-- **1 oktober:** De gehele droogteperiode 2022 is er niet gekort op water bij de waterverdeling binnen RDO Noord. Wel is zuinig omgegaan met water en zijn maatregelen genomen tegen zoutindringing. Ook zijn schutsluizen minimaal in bedrijf genomen om minder zoutwater binnen te krijgen in de zoetwatersystemen van waterbeheerders. Per 1 oktober zijn de schutsluizen van RWS MNN weer normaal in bedrijf genomen.
+- **1 oktober:** De gehele droogteperiode 2022 is er niet gekort op water bij de waterverdeling binnen RDO Noord. Wel is zuinig omgegaan met water en zijn maatregelen genomen tegen zoutindringing. Ook zijn schutsluizen minimaal in bedrijf genomen om minder zoutwater binnen te krijgen in de zoetwatersystemen van waterbeheerders. Per 1 oktober zijn de schutsluizen weer normaal in bedrijf genomen.
 
-```{r windevent2022, out.width='70%', echo=FALSE, fig.cap="Windsnelheid [m/s] en -richting bij Stavoren (boven) en chlorideconcentratie in de vaargeul bij Den Oever [mg/l] (onder) voor de periode van 14 september t/m 29 september 2022. Dit is een snapshot uit de interactieve figuur in paragraaf 2.1."}
+```{r windevent2022, out.width='70%', echo=FALSE, fig.cap="Windsnelheid [m/s] en -richting bij Stavoren (boven) en chlorideconcentratie in de vaargeul bij Den Oever [mg/l] (onder) voor de periode van 10 september t/m 5 oktober 2022. Dit is een snapshot uit de interactieve figuur in paragraaf 2.1."}
 knitr::include_graphics("images/windevent2022.png")
 ```
 
 ### Discussie
 
-De meetgegevens laten zien hoe de zoutgehalten zich rond de beschreven ingrepen ontwikkelden. Door onvolledige registratie, gelijktijdige inzet van maatregelen en variërende omstandigheden kan de effectiviteit van individuele maatregelen nier betrouwbaar uit de meetgegevens worden afgeleid. Hiervoor zijn complete registraties van onder meer debieten, zoutgehalten en de inzet van spui- en schutsluizen nodig. Effecten van individuele maatregelen kunnen in veel gevallen in meer detail worden geanalyseerd met behulp van een analytisch/numeriek model. Metingen gedurende maatregelen kunnen gebruikt worden om deze modellen te kalibreren/valideren.
+De meetgegevens laten zien hoe de zoutgehalten zich rond de beschreven ingrepen ontwikkelden. Door onvolledige registratie, gelijktijdige inzet van maatregelen en variërende omstandigheden kan de effectiviteit van individuele maatregelen niet betrouwbaar uit de meetgegevens worden afgeleid. Hiervoor zijn complete registraties van onder meer debieten, zoutgehalten en de inzet van spui- en schutsluizen nodig. Effecten van individuele maatregelen kunnen in veel gevallen in meer detail worden geanalyseerd met behulp van een analytisch/numeriek model. Metingen gedurende maatregelen kunnen gebruikt worden om deze modellen te kalibreren/valideren.
 
 De zoutlast via de spui- en schutsluizen is met de huidige registraties niet betrouwbaar te kwantificeren. Een deel van de benodigde gegevens wordt al vastgelegd. Voor een betrouwbare kwantificering is het nodig om alle meet- en bedieningsgegevens die van invloed zijn op het peil en de zoutgehalten gelijktijdig vast te leggen. Per type sluis gaat het om de volgende gegevens:
 
