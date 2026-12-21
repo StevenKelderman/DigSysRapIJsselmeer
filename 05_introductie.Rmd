@@ -29,7 +29,7 @@ Als aanvulling worden meetreeksen van Rijkswaterstaat uit de WADAR-database gebr
 
 De twee databronnen vullen elkaar aan: de water- en zoutbalansen bieden een breed overzicht van het watersysteem, terwijl WADAR aanvullende meetgegevens en langere tijdreeksen beschikbaar stelt. WADAR bevat echter uitsluitend meetlocaties van Rijkswaterstaat en dekt daardoor niet alle locaties uit de balansen.
 
-Ontbrekende waarden in de figuren betekenen dat voor de betreffende locatie of periode geen gegevens beschikbaar zijn, niet dat de waarde nul is.
+Ontbrekende waarden in de figuren duiden op het ontbreken van gegevens voor de betreffende locatie of periode en mogen niet worden geïnterpreteerd als nulwaarden.
 
 ## Leeswijzer
 Deze rapportage bestaat uit twee samenhangende delen: een dynamisch deel in Hoofdstuk \@ref(meetdata) en een meer statisch deel in Hoofdstuk \@ref(systeemanalyse).
