@@ -23,15 +23,15 @@ Naast het bundelen van systeemkennis is het doel om de effecten van ingrepen en 
 
 ## Verwerkte gegevens
 
-De figuren in deze digitale systeemrapportage van het IJsselmeergebied zijn gebaseerd op de water- en zoutbalansen van het IJsselmeer, Markermeer en de Randmeren, opgesteld door RURA-Arnhem en Deltares. Deze balansen zijn samengesteld uit gegevens van de betrokken waterbeheerders en geven een breed beeld van de wateraanvoer en -afvoer in het gebied. De figuren tonen momenteel gegevens over de periode 2018 tot en met 2022.
+De figuren in deze DSR van het IJsselmeergebied zijn gebaseerd op de water- en zoutbalansen van het IJsselmeer en Markermeer, opgesteld door RURA-Arnhem en Deltares. Deze balansen zijn samengesteld uit gegevens van de betrokken waterbeheerders en geven een breed beeld van de aanvoer en afvoer van water en zout in het gebied. De figuren tonen momenteel gegevens over de periode 2018 tot en met 2022.
 
-Als aanvulling worden meetreeksen van Rijkswaterstaat uit de WADAR-database gebruikt voor debieten, windsnelheid, windrichting en chlorideconcentraties. Deze meetreeksen maken het mogelijk om voor verschillende locaties ontwikkelingen over een langere periode te bekijken.
+Als aanvulling worden meetreeksen van Rijkswaterstaat uit de WADAR-database gebruikt voor afvoer, windsnelheid, windrichting en chlorideconcentratie. Deze meetreeksen maken het mogelijk om voor verschillende locaties ontwikkelingen over een langere periode te bekijken.
 
 De twee databronnen vullen elkaar aan: de water- en zoutbalansen bieden een breed overzicht van het watersysteem, terwijl WADAR aanvullende meetgegevens en langere tijdreeksen beschikbaar stelt. WADAR bevat echter uitsluitend meetlocaties van Rijkswaterstaat en dekt daardoor niet alle locaties uit de balansen.
 
 Ontbrekende waarden in de figuren betekenen dat voor de betreffende locatie of periode geen gegevens beschikbaar zijn, niet dat de waarde nul is.
 
 ## Leeswijzer
-Deze rapportage bestaat uit twee samenhangende delen: een dynamisch deel in Hoofdstuk \@ref(meetdata) en een statisch deel in Hoofdstuk \@ref(systeemanalyse).
+Deze rapportage bestaat uit twee samenhangende delen: een dynamisch deel in Hoofdstuk \@ref(meetdata) en een meer statisch deel in Hoofdstuk \@ref(systeemanalyse).
 
 Hoofdstuk \@ref(meetdata) bevat meetgegevens over water, wind en zout in het IJsselmeergebied. Daarnaast geeft het hoofdstuk een overzicht van de ingrepen tijdens de droogteperioden van 2018 en 2022. Waar de beschikbare informatie dit toelaat, worden ook de relevante fysische processen en de effectiviteit van deze ingrepen beschouwd. Zodra nieuwe gegevens beschikbaar komen, kan dit deel periodiek worden geactualiseerd en aangevuld en kunnen extra periodes worden beschouwd. Hoofdstuk \@ref(systeemanalyse) beschrijft de werking van het watersysteem, de belangrijkste fysische processen, relevante bedreigingen en risico’s, en mogelijke beheermaatregelen en handelingsperspectieven. Dit deel vormt de inhoudelijke basis voor de interpretatie van de gegevens in het dynamische deel. Dit hoofdstuk zal waarschijnlijk niet periodiek geüpdatet worden, maar kan echter in de loop van de tijd wel aangevuld worden met nieuwe kennis en inzichten.
