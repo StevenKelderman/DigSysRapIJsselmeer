@@ -224,11 +224,11 @@ De spuistrategie voor de zomer heeft twee doelen: voldoende zoet water beschikba
 
 <u>**Zoutwaterafvoer (ZWA):**</u>
 
-De ZWA voert zout water uit de ontgrondingskuilen achter de spuisluizen af, maar heeft onvoldoende capaciteit om spuien te vervangen. Het doel van de ZWA is het visvriendelijk spuibeheer mogelijk te maken, waarbij een zoutlast op het IJsselmeer mag komen die met de hevels kan worden afgevoerd. De hevels zijn ontworpen voor een getijgemiddeld debiet van circa 0,3 tot 0,5 m^3^/s (Rijkswaterstaat, 2020a). De afvoer vindt bij laagwater onder vrij verval plaats, zolang het waterpeil in het IJsselmeer hoger is dan in de Waddenzee. In de praktijk is dat ongeveer vier uur per getij.
+De ZWA voert zout water uit de ontgrondingskuilen achter de spuisluizen af, maar heeft onvoldoende capaciteit om spuien te vervangen. Het doel van de ZWA is het visvriendelijk spuibeheer mogelijk te maken, waarbij een zoutlast op het IJsselmeer mag komen die met de ZWA kan worden afgevoerd. De ZWA is ontworpen voor een getijgemiddeld debiet van circa 0,3 tot 0,5 m^3^/s (Rijkswaterstaat, 2020a). De afvoer vindt bij laagwater onder vrij verval plaats, zolang het waterpeil in het IJsselmeer hoger is dan in de Waddenzee. In de praktijk is dat ongeveer vier uur per getij.
 
-Rijkswaterstaat onderzocht de werking van de ZWA met proeven bij Den Oever (augustus 2017) en Kornwerderzand (juni 2018). De spronglaag bleef tijdens de proeven lange tijd op dezelfde diepte, waardoor de effectiviteit moeilijk vast te stellen was. De ZWA leek minder water af te voeren dan verwacht. Een waarschijnlijke verklaring is dat er meer zout water uit het spuicomplex lekte dan aangenomen. Daardoor bleven de kuilen zich sneller vullen dan verwacht en werd het effect van de hevels mogelijk tenietgedaan (Rijkswaterstaat, 2018b).
+Rijkswaterstaat onderzocht de werking van de ZWA met proeven bij Den Oever (augustus 2017) en Kornwerderzand (juni 2018). De spronglaag bleef tijdens de proeven lange tijd op dezelfde diepte, waardoor de effectiviteit moeilijk vast te stellen was. De ZWA leek minder af te voeren dan verwacht. Een waarschijnlijke verklaring is dat er meer zout water uit het spuicomplex lekte dan aangenomen. Daardoor bleven de kuilen zich sneller vullen dan verwacht en werd het effect van de ZWA mogelijk tenietgedaan (Rijkswaterstaat, 2018b).
 
-Tijdens de droogte van 2018 zijn pompen op de ZWA geplaatst om ook bij hoogwater zout water te kunnen afvoeren. Volgens de pompregistraties kon elke hevel daardoor continu 0,6 m^3^/s afvoeren (Rijkswaterstaat, 2020a).
+Tijdens de droogte van 2018 zijn pompen op de ZWA geplaatst om ook bij hoogwater zout water te kunnen afvoeren. Volgens de pompregistraties kon elke ZWA daardoor continu 0,6 m^3^/s afvoeren (Rijkswaterstaat, 2020a).
 
 <u>**Schutsluizen:**</u>
 
@@ -258,7 +258,7 @@ knitr::include_graphics("images/vismigratiekalender.png")
 
 <u>**Waterverdeling Rijn:**</u>
 
-Bij een Rijnafvoer van 1.600 tot 2.600 m^3^/s bij Lobith sluit stuw Driel geleidelijk. Door de stuw eerder te sluiten, kan via de IJssel iets meer water naar het IJsselmeer stromen. Die extra aanvoer kan helpen het meerpeil te verhogen en zo een zoetwaterbuffer op te bouwen.
+Bij een Rijnafvoer van 1700 tot 2600 m^3^/s bij Lobith sluit stuw Driel geleidelijk. Door de stuw eerder te sluiten, kan via de IJssel iets meer water naar het IJsselmeer stromen. Die extra aanvoer kan helpen het meerpeil te verhogen en zo een zoetwaterbuffer op te bouwen.
 
 <u>**Meet- en monitoringsnetwerk:**</u>
 
