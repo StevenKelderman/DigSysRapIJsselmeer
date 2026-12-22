@@ -20,7 +20,7 @@
 
 ## Water- en zoutbalansen
 ### Brondata
-De basis voor de figuren in deze digitale systeemrapportage IJsselmeergebied bestaat uit de water- en zoutbalansen van het IJsselmeer en Markermeer. Deze balansen zijn opgesteld door RURA-Arnhem en Deltares en beschreven in de memo Update database IJsselmeer - data 2022_ P231116R_2023_11-04-2024. Ze zijn samengesteld uit gegevens van de betrokken waterbeheerders van de aan- en afvoerlocaties in en rond het IJsselmeergebied.
+De basis voor de figuren in deze digitale systeemrapportage IJsselmeergebied bestaat uit de water- en zoutbalansen van het IJsselmeer en Markermeer. Deze balansen zijn opgesteld door RURA-Arnhem en Deltares en zijn beschreven in het memo Update database IJsselmeer - data 2022_ P231116R_2023_11-04-2024. Ze zijn samengesteld uit gegevens van de betrokken waterbeheerders over de aan- en afvoerlocaties in en rond het IJsselmeergebied.
 
 Een voordeel van de balansen is dat ze veel relevante locaties omvatten en samen een breed beeld van het watersysteem geven. De gegevens zijn echter niet publiek beschikbaar in een eenvoudig herbruikbaar formaat. Hoewel voor sommige posten een langere periode beschikbaar is, tonen de figuren in deze rapportage momenteel alleen gegevens van 2018 tot en met 2022.
 
@@ -36,14 +36,14 @@ Als aanvullende bron worden meetreeksen van Rijkswaterstaat uit de WADAR-databas
 WADAR bevat alleen meetlocaties van Rijkswaterstaat. Locaties van andere waterbeheerders, die wel relevant zijn voor het IJsselmeergebied, ontbreken daardoor. De WADAR-reeksen vervangen de balansen dus niet: ze bieden een aanvullende meetbron, maar bestrijken niet alle locaties die in de balans zijn opgenomen.
 
 ### Reeksen en meetlocaties
-De zoutfiguren tonen gemeten chlorideconcentraties in mg/l. Waar beschikbaar worden metingen op verschillende dieptes afzonderlijk weergegeven. De gebruikte locaties omvatten onder meer Andijk en PWN/WRK III, meetpunten bij Den Oever en Kornwerderzand, Vrouwezand en gemaal Lely in het IJsselmeer, en meetpunten bij gemaal Blocq van Kuffeler, gemaal Zeeburg, Schellingwouderbrug en Schellingwoude in het Markermeer. De windreeks toont snelheid en richting bij Stavoren. Voor de zoutfiguren worden naast de WADAR-metingen ook aangeleverde dagelijkse chloridegegevens gebruikt.
+De zoutfiguren tonen gemeten chlorideconcentraties in mg/l. Waar beschikbaar worden metingen op verschillende dieptes afzonderlijk weergegeven. De gebruikte locaties omvatten onder meer Andijk en PWN/WRK III, meetpunten bij Den Oever en Kornwerderzand, Vrouwezand en gemaal Lely in het IJsselmeer, en meetpunten bij gemaal Blocq van Kuffeler, gemaal Zeeburg, Schellingwouderbrug en Schellingwoude in het Markermeer. De windreeks toont snelheid en richting bij Stavoren en de Houtribdijk. Voor de zoutfiguren worden naast de WADAR-metingen ook aangeleverde dagelijkse chloridegegevens gebruikt.
 
 ## Ontbrekende waarden
 Ontbrekende waarden in de figuren duiden op het ontbreken van gegevens voor de betreffende locatie of periode en mogen niet worden geïnterpreteerd als nulwaarden.
 
-# Aannvullende figuren {#extrafiguren}
+# Aanvullende figuren {#extrafiguren}
 ## Water {#water}
-Deze paragraaf beschrijft de verschillende componenten van de waterbalans van het IJsselmeer. Eerst worden de verschillende posten van wateraanvoer en -afvoer afzondelijk gepresenteerd. Vervolgens worden deze componenten samengebracht in één waterbalans op dagbasis voor de jaren 2018 t/m 2022. 
+Deze paragraaf toont de verschillende componenten van de waterbalans van het IJsselmeer. Eerst worden de verschillende posten van wateraanvoer en -afvoer afzondelijk gepresenteerd. Vervolgens worden deze componenten samengebracht in één waterbalans op dagbasis voor de jaren 2018 t/m 2022. 
 
 
 ```{r 01-Debiet-IJssel, echo=FALSE, fig.cap="Gemiddelde IJsselafvoer per dag bij Olst."}
