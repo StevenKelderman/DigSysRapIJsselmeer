@@ -27,7 +27,7 @@ Deze paragraaf bevat twee interactieve figuren: één voor het IJsselmeer en é�
 
 - Onder: de chlorideconcentratie (op verschillende dieptes) op een meetlocatie die in de figuur kan worden geselecteerd.
 
-Bovenaan beide interactieve figuren kan een jaar worden geselecteerd. Alle drie de subfiguren tonen vervolgens de gegevens voor het gekozen jaar. Daarnaast is het mogelijk om in te zoomen en om via de legenda afzonderlijke gegevensreeksen aan of uit te zetten.
+Bovenaan beide interactieve figuren kan een jaar worden geselecteerd. Alle drie de subfiguren tonen vervolgens de gegevens voor het gekozen jaar. Daarnaast is het mogelijk om in te zoomen en om via de legenda afzonderlijke gegevensreeksen aan of uit te zetten. Appendix \@ref(extrafiguren) toont de losse figuren waaruit de interactieve figuren zijn opgebouwd. 
 
 Figuur \@ref(fig:kaartDDLlocaties) geeft een overzicht van alle locaties die zijn meegenomen bij het opstellen van de waterbalansen voor het IJsselmeer en Markermeer.
 
@@ -110,13 +110,13 @@ Het onderstaande overzicht bundelt het peilbeheer, de zoutbestrijding en de droo
 
 - **27 juli t/m 17 augustus:** Markermeerwater werd via de Zuidersluis, Hoge Vaart en gemaal Lovink naar de Veluwerandmeren geleid om het dalende peil daar tegen te gaan (zie Figuur \@ref(fig:route-vrm)).
 
-  Na de neerslag van 8 augustus steeg het peil van de Veluwerandmeren. Op 16 augustus was het streefpeil bereikt en vanaf 17 augustus werd doorvoer gestopt. Er is in totaal bijna 29 miljoen m³ verpompt.
+  Na de neerslag van 8 augustus steeg het peil van de Veluwerandmeren. Op 16 augustus was het streefpeil bereikt en vanaf 17 augustus werd de doorvoer gestopt. Er is in totaal bijna 29 miljoen m³ verpompt.
 
 ```{r route-vrm, out.width='50%', echo=FALSE, fig.cap="Overzicht van de route Zuidersluis – Hoge Vaart – Gemaal Lovink die gebruikt werd om water uit het Markermeer naar de Veluwerandmeren te sturen."}
 knitr::include_graphics("images/route-vrm.png")
 ```
 
-- **Vanaf 19 juli:** RDO Noord kwam wekelijks bijeen, omdat de watervraag en de verdamping groter was dan de aanvoer naar de meren.
+- **Vanaf 19 juli:** RDO Noord kwam wekelijks bijeen, omdat de watervraag en de verdamping groter waren dan de aanvoer naar de meren.
 
 - **Vanaf 21 augustus:** Na de neerslag eerder in augustus kon er weer naar de Waddenzee worden gespuid bij Kornwerderzand en Den Oever (zie Figuur \@ref(fig:spuien2018)). Doorspoeling kreeg voorrang om het verhoogde chloridegehalte terug te dringen.
 
@@ -156,7 +156,7 @@ knitr::include_graphics("images/Qijssel-2022.png")
 
 Het onderstaande overzicht bundelt het peilbeheer, de zoutbestrijding en de droogtecoördinatie zoals beschreven in de maandtoelichtingen en de verslagen van RDO Noord 2022.
 
-- **1 juli t/m eind augustus:** Bij de Afsluitdijk werd alleen gespuid om zoutindringing tegen te gaan en werd het water zoveel mogelijk vastgehouden. Het spuien ging ten koste van het meerpeil. Hierdoor zijn de meerpeilen van het IJsselmeer en Markermeer lager uitgekomen, dan wanneer er niet tegen zoutindringing was gespuid (zoals in 2018). De beschikbaarheid van de spuisluizen in de Afsluitdijk was de gehele droogteperiode 60% i.v.m. werkzaamheden project Afsluitdijk.
+- **1 juli t/m eind augustus:** Bij de Afsluitdijk werd alleen gespuid om zoutindringing tegen te gaan en werd het water zoveel mogelijk vastgehouden. Het spuien ging ten koste van het meerpeil. Hierdoor zijn de meerpeilen van het IJsselmeer en Markermeer lager uitgekomen, dan wanneer er niet tegen zoutindringing was gespuid (zoals in 2018). De beschikbaarheid van de spuisluizen in de Afsluitdijk was de gehele droogteperiode 60% i.v.m. werkzaamheden.
 
 - **5 juli:** De waterbeheerders in de regio werden geïnformeerd over het opzetten van het peil van het IJsselmeer en Markermeer. De peilopzet lukte slechts gedeeltelijk door de snelle afname van de Rijnafvoer en de toenemende warmte en droogte.
 
